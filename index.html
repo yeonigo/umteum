@@ -140,7 +140,7 @@ summary::after{content:"+";font-size:26px;font-weight:300;color:var(--soft)}deta
 .end{text-align:center;padding-block:clamp(190px,26vw,390px)}.end button{margin-top:36px}
 footer{position:relative;padding-block:28px;color:var(--soft);font-size:14px}
 @media(max-width:820px){.r{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.r>span{grid-column:1/-1}}
-@media(max-width:640px){.r,.two{grid-template-columns:minmax(0,1fr)}.pic{aspect-ratio:5/4}nav [data-to]:not(.logo){display:none}.win>svg{width:620px;left:29%;max-width:none}details{padding-top:8px}}
+@media(max-width:640px){.r,.two{grid-template-columns:minmax(0,1fr)}.pic{aspect-ratio:5/4}nav [data-to]:not(.logo){display:none}.win{height:min(104vw,460px)}.win>svg{width:calc(100% - 4px);height:calc(100% - 112px);top:calc(50% - 38px)}details{padding-top:8px}}
 
 /* 편집 화면 */
 #app{height:100%;display:flex;flex-direction:column}
@@ -933,8 +933,10 @@ function pic(root,bg='var(--bg)',dim){const m=map;map={root};layout();const e=ex
   return`<svg viewBox="${[e.x,e.y,e.w,e.h].map(n1).join(' ')}" width="${n1(e.w)}" height="${n1(e.h)}" aria-hidden="true">${h}</svg>`}
 const SAY={'브랜드':'우리 브랜드가 사람이라면<br>어떤 모습일까?','제품 디자인':'이 물건은 누가 언제<br>어떻게 쓰게 될까?','화면 UX':'사람들은 어느 순간에<br>멈칫하게 될까?','실내 디자인':'이 방에서는 하루가<br>어떻게 흘러갈까?','건축 디자인':'이 땅에는 어떤 건물이<br>어울릴까?','SCAMPER':'익숙한 것을 비틀면<br>무엇이 새로워질까?','육하원칙':'누가, 왜, 어떻게?<br>빠뜨린 건 없을까?','빈 맵':'지금 떠오른<br>그 단어는 무엇일까?'};
 const grown={};
+const slim=matchMedia('(max-width:640px)');slim.addEventListener('change',()=>pics());
 function pics(){
-  const S=parse(SAMPLE);S.ico='가게';S.c[0].c[1].star=1;S.c[3].c[2].star=1;
+  /* 휴대폰에서는 PC 맵을 자르지 않고, 폭에 맞는 작은 맵을 따로 그린다 */
+  const S=parse(slim.matches?'동네 빵집\n\t느낌\n\t\t빵 냄새\n\t\t햇살\n\t손님\n\t\t직장인\n\t\t할머니\n\t색\n\t\t버터\n\t\t불빛':SAMPLE);S.ico='가게';S.c[0].c[1].star=1;if(slim.matches){S.t='동네\n빵집';S.c.forEach((n,i)=>{n.side=1;n.col=i})}else S.c[3].c[2].star=1;
   document.querySelector('.win>svg')?.remove();document.querySelector('.win').insertAdjacentHTML('afterbegin',pic(S));grown.win=()=>sprout('.win>svg',S,'var(--bg)',b=>!b.d?-1:b.d===1?160+S.c.indexOf(b.n)*165:idx[b.p.id].at+410+b.p.c.indexOf(b.n)*125,850);grown.win();
   const A=parse('의자\n\t앉는 순간\n\t\t기대기\n\t\t걸터앉기\n\t소재\n\t\t휜 합판\n\t\t재생 펠트\n\t놓이는 곳\n\t\t창가');A.c.forEach(c=>c.side=1);$('pic1').innerHTML=pic(A,'var(--gray)');
   const B=parse('봄 전시\n\t포스터\n\t동선\n\t굿즈');B.c.forEach((c,i)=>{c.side=i?1:-1;c.col=[1,0,2][i]});$('selp').querySelector('svg')?.remove();$('selp').insertAdjacentHTML('beforeend',pic(B,'var(--gray)'));
