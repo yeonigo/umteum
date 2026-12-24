@@ -38,7 +38,7 @@ nav .logo{margin-right:auto}
 nav .go2{background:color-mix(in srgb,var(--ink) 7%,transparent);padding:0 20px}
 #home .white{background:#fff;color:#2b3a35;min-height:54px;padding:0 28px;font-size:18px}#home .white:hover{background:#f3fff0}
 .top,.end{position:relative;isolation:isolate;overflow:hidden;color:#16211d;background:linear-gradient(100deg,#fffd9b,#c7ffa8 18%,#8de88d 42%,#9bffb7 72%,#fffd9b)}
-.top{margin-top:-64px;padding-block:clamp(124px,12.5vw,176px) clamp(64px,8vw,120px)}.hd{text-align:center}
+.top{margin-top:-64px;padding-block:clamp(124px,12.5vw,176px) clamp(28px,3.4vw,52px)}.hd{text-align:center}
 nav:not(.up){color:#16211d}nav:not(.up) .go2{background:#fff;color:#2b3a35}nav:not(.up) .go2:hover{background:#f3fff0}
 .acts{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:36px}
 #home h2.sp{opacity:1;filter:none;transform:none}
@@ -49,7 +49,7 @@ nav:not(.up){color:#16211d}nav:not(.up) .go2{background:#fff;color:#2b3a35}nav:n
 #mv3 .dr{clip-path:inset(100% -20px -8px);transition:clip-path 1.3s .35s cubic-bezier(.45,0,.25,1)}#mv3.ran .dr{clip-path:inset(-8px -20px -8px)}
 h2.sp:not(.ran) i,.pv:not(.ran) circle,#mv1:not(.ran) .far,#mv3:not(.ran) .dr{transition:none!important}
 @media(prefers-reduced-motion:reduce){.sp i,.ring circle+circle,#mv1 .far,#mv3 .dr{transition:none}.sp i{opacity:1;filter:none;transform:none}}
-.top .win{color:var(--ink);margin-top:clamp(24px,2.6vw,36px)}
+.top .win{color:var(--ink);margin-top:clamp(40px,4.4vw,64px)}
 #cue{width:64px;height:64px;margin:clamp(24px,2.6vw,36px) auto 0;display:grid;place-items:center;color:#16211d;opacity:.42;pointer-events:none}#cue svg{width:32px;height:36px}#cue path{animation:cue 1.8s ease-in-out infinite}#cue path+path{animation-delay:.22s}
 @keyframes cue{0%,100%{opacity:.3;transform:translateY(-3px)}45%{opacity:1;transform:translateY(4px)}}
 @media(prefers-reduced-motion:reduce){#cue path{animation:none}}
@@ -66,7 +66,7 @@ h2.sp:not(.ran) i,.pv:not(.ran) circle,#mv1:not(.ran) .far,#mv3:not(.ran) .dr{tr
 @media(max-width:640px){.rv{filter:blur(7px)}}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;filter:none;transform:none;transition:none}}
 .win{background:var(--bg);border-radius:10px;overflow:hidden;box-shadow:var(--card);height:clamp(340px,46vw,580px);position:relative}
-.win>svg{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);width:max(94%,820px);height:auto}
+.win>svg{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);width:94%;height:auto}@media(min-width:641px) and (max-width:960px){.win>svg{height:calc(100% - 96px);top:calc(50% - 32px)}}
 .fake{box-shadow:var(--edge),var(--card);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);position:absolute;left:50%;bottom:22px;transform:translateX(-50%);display:flex;gap:4px;background:var(--glass);border-radius:8px;padding:6px;font-size:14px;font-weight:500;white-space:nowrap}
 .fake span{padding:7px 14px}.fake b{background:var(--pt);color:var(--ptink);padding:7px 16px;border-radius:99px;font-weight:500}
 h2{font-size:clamp(28px,4vw,46px);line-height:1.28;font-weight:700;letter-spacing:-.03em}
@@ -258,8 +258,8 @@ dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px;margin:0;
   <h1>머릿속 아이디어를<br>가지로 펼쳐 보세요</h1>
   <p class="desc">디자이너를 위한 마인드맵이에요.<br>떠오르는 대로 가지를 뻗고, 옮기고, 골라 보세요.</p>
   <div class="acts"><button class="big dark" data-new>바로 그려 보기</button><button class="white" id="hIn">받은 맵 열기</button></div>
-  <div id="cue"><svg viewBox="0 0 32 36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 10 9L26 6"/><path d="m6 19 10 9 10-9"/></svg></div>
 </div>  <div class="win" role="img" aria-label="동네 빵집 리브랜딩을 주제로 펼친 예시 마인드맵"><div class="fake" aria-hidden="true"><span>가지 추가</span><span>별표</span><b>질문 카드</b></div></div>
+  <div id="cue"><svg viewBox="0 0 32 36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 10 9L26 6"/><path d="m6 19 10 9 10-9"/></svg></div>
 </div></section>
 <section class="feat in" id="feat">
   <h2 class="rv">생각이 끊기지 않게<br>손은 가볍게</h2>
@@ -781,7 +781,9 @@ async function pngOut(){const im={};for(const s of srcs(map.root))im[s]=await gr
   g.fillStyle=bg;g.fillRect(0,0,c.width,c.height);g.scale(k,k);g.translate(-e.x,-e.y);g.textAlign='center';
   const p=o=>{if(o.l){g.save();g.globalAlpha=.5;g.strokeStyle=o.s;g.lineWidth=1.8;g.lineCap='round';g.setLineDash([1,7]);g.stroke(new Path2D(o.l));g.restore();return}if(o.src){const i=im[o.src];if(i){g.save();g.clip(new Path2D(rr(o.x,o.y,o.w,o.h,4)));g.drawImage(i,o.x,o.y,o.w,o.h);g.restore()}return}if(o.ic){g.save();g.translate(o.x,o.y);g.scale(o.z,o.z);g.strokeStyle=o.s;g.lineWidth=1.6;g.lineCap=g.lineJoin='round';g.stroke(new Path2D(o.ic));g.restore();return}if(o.g){g.fillStyle=paintG(g,o.g);g.fill(new Path2D(o.d));return}if(o.e){g.strokeStyle=paintG(g,o.e);g.lineWidth=1.1;g.stroke(new Path2D(o.d));return}g.fillStyle=o.f;if(o.d){const q=new Path2D(o.d);g.globalAlpha=o.a||1;if(o.f!=='none')g.fill(q);g.globalAlpha=1;if(o.s){g.globalAlpha=o.so||1;g.strokeStyle=o.s;g.lineWidth=o.so?1:1.8;g.stroke(q);g.globalAlpha=1}}else{g.font=`${o.b?400:600} ${o.z}px ${o.b?F.b:F.d}`;g.fillText(o.t,o.x,o.y)}};
   for(const s of scene(ink,bg))s.id?s.o.forEach(p):p(s);return new Promise((r,j)=>c.toBlob(b=>b?r(b):j(),'image/png'))}
-const save=async(n,d)=>{$('dOut').close();try{await dl.save({filename:n,data:await d});toast('저장했어요')}catch{toast('저장하지 않았어요')}};
+/* claude.ai 밖(깃허브 등)에서는 브라우저의 내려받기를 쓴다 */
+const webDl={async save({filename,data}){const u=URL.createObjectURL(data),a=document.createElement('a');a.href=u;a.download=filename;a.hidden=true;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),6e4);return'내려받기를 시작했어요'}};
+const save=async(n,d)=>{$('dOut').close();try{const t=await dl.save({filename:n,data:await d});toast(dl===webDl?t:'저장했어요')}catch{toast('저장하지 않았어요')}};
 click('bOut',()=>{commit();warm();$('txt').value=toText(map.root);show('dOut')});
 click('oPng',()=>save(file('.png'),pngOut()));click('oSvg',()=>save(file('.svg'),warm().then(()=>new Blob([svgOut()],{type:'image/svg+xml'}))));
 click('oCopy',()=>copy(svgOut(),'SVG를 복사했어요. 디자인 툴에 붙여넣으세요.'));click('tCopy',()=>copy($('txt').value,'텍스트를 복사했어요'));
@@ -933,10 +935,10 @@ function pic(root,bg='var(--bg)',dim){const m=map;map={root};layout();const e=ex
   return`<svg viewBox="${[e.x,e.y,e.w,e.h].map(n1).join(' ')}" width="${n1(e.w)}" height="${n1(e.h)}" aria-hidden="true">${h}</svg>`}
 const SAY={'브랜드':'우리 브랜드가 사람이라면<br>어떤 모습일까?','제품 디자인':'이 물건은 누가 언제<br>어떻게 쓰게 될까?','화면 UX':'사람들은 어느 순간에<br>멈칫하게 될까?','실내 디자인':'이 방에서는 하루가<br>어떻게 흘러갈까?','건축 디자인':'이 땅에는 어떤 건물이<br>어울릴까?','SCAMPER':'익숙한 것을 비틀면<br>무엇이 새로워질까?','육하원칙':'누가, 왜, 어떻게?<br>빠뜨린 건 없을까?','빈 맵':'지금 떠오른<br>그 단어는 무엇일까?'};
 const grown={};
-const slim=matchMedia('(max-width:640px)');slim.addEventListener('change',()=>pics());
+const slim=matchMedia('(max-width:640px)');mid=matchMedia('(max-width:960px)');for(const m of[slim,mid])m.addEventListener('change',()=>pics());
 function pics(){
   /* 휴대폰에서는 PC 맵을 자르지 않고, 폭에 맞는 작은 맵을 따로 그린다 */
-  const S=parse(slim.matches?'동네 빵집\n\t느낌\n\t\t빵 냄새\n\t\t햇살\n\t손님\n\t\t직장인\n\t\t할머니\n\t색\n\t\t버터\n\t\t불빛':SAMPLE);S.ico='가게';S.c[0].c[1].star=1;if(slim.matches){S.t='동네\n빵집';S.c.forEach((n,i)=>{n.side=1;n.col=i})}else S.c[3].c[2].star=1;
+  const S=parse(slim.matches?'동네 빵집\n\t느낌\n\t\t빵 냄새\n\t\t햇살\n\t손님\n\t\t직장인\n\t\t할머니\n\t색\n\t\t버터\n\t\t불빛':mid.matches?'동네 빵집\n\t느낌\n\t\t빵 냄새\n\t\t아침 햇살\n\t손님\n\t\t직장인\n\t\t할머니\n\t색\n\t\t버터\n\t\t오븐 불빛\n\t로고\n\t\t식빵 모양\n\t\t손글씨\n\t공간\n\t\t열린 주방\n\t\t이름표\n\t포장\n\t\t창문 봉투\n\t\t날짜 도장':SAMPLE);S.ico='가게';S.c[0].c[1].star=1;if(slim.matches){S.t='동네\n빵집';S.c.forEach((n,i)=>{n.side=1;n.col=i})}else S.c[3].c[mid.matches?1:2].star=1;
   document.querySelector('.win>svg')?.remove();document.querySelector('.win').insertAdjacentHTML('afterbegin',pic(S));grown.win=()=>sprout('.win>svg',S,'var(--bg)',b=>!b.d?-1:b.d===1?160+S.c.indexOf(b.n)*165:idx[b.p.id].at+410+b.p.c.indexOf(b.n)*125,850);grown.win();
   const A=parse('의자\n\t앉는 순간\n\t\t기대기\n\t\t걸터앉기\n\t소재\n\t\t휜 합판\n\t\t재생 펠트\n\t놓이는 곳\n\t\t창가');A.c.forEach(c=>c.side=1);$('pic1').innerHTML=pic(A,'var(--gray)');
   const B=parse('봄 전시\n\t포스터\n\t동선\n\t굿즈');B.c.forEach((c,i)=>{c.side=i?1:-1;c.col=[1,0,2][i]});$('selp').querySelector('svg')?.remove();$('selp').insertAdjacentHTML('beforeend',pic(B,'var(--gray)'));
@@ -1016,7 +1018,7 @@ replay(t.closest('.pv'),.6,()=>{const a=performance.now(),f=()=>{const u=Math.mi
 
 /* ---- 시작 ---- */
 pics();render();route();connect();
-window.claude?.use?.('downloads').then(d=>{dl=d;if(d)$('oPng').hidden=$('oSvg').hidden=false}).catch(()=>{});
+(window.claude?.use?window.claude.use('downloads'):Promise.resolve(webDl)).then(d=>{dl=d;if(d)$('oPng').hidden=$('oSvg').hidden=false}).catch(()=>{});
 let moved=false;for(const t of['pointerdown','wheel','keydown'])addEventListener(t,()=>moved=true,{once:true,capture:true});
 document.fonts?.addEventListener('loadingdone',()=>{pics();render();paintSee();if(!moved&&cv.clientWidth)fit()});
 const ro=new ResizeObserver(()=>{if(cv.clientWidth)moved?view():fit()});ro.observe(cv);
