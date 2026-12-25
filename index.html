@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>움틈 마인드맵</title>
-<meta name="claude:search" content="디자이너의 아이디어 발상을 위한 마인드맵 사이트. 소개 홈에서 시작 틀을 고르면 편집 화면이 열리고, 가지를 뻗고 끌어 옮기고 색과 별표를 붙이고 질문 카드로 발상을 넓힌다. 이미지와 픽토그램도 붙이고 이미지는 크게 볼 수 있다. 맵을 링크나 코드로 공유해 다른 사람이나 다른 기기에서 열고, PNG, SVG, 텍스트로 내보낸다. 발표 모드, 집중 모드, 5분 발산 타이머, 찾기, 생각 사이 점선 연결, 이미지에서 색 뽑기, 고른 생각으로 새 맵 만들기도 있다. 넓은 여백, 굵은 고딕 제목, 초록, 민트, 연두, 연노랑이 매끈하게 흐르는 밝은 그라데이션, 옅은 그림자의 카드. Mind map, brainstorming tool, similar to XMind or MindMeister.">
+<meta name="claude:search" content="디자이너, 기획자, 작가의 아이디어 발상을 위한 마인드맵 사이트. 디자인, 기획, 글쓰기별 시작 틀과 질문 카드가 있다. 소개 홈에서 시작 틀을 고르면 편집 화면이 열리고, 가지를 뻗고 끌어 옮기고 색과 별표를 붙이고 질문 카드로 발상을 넓힌다. 이미지와 픽토그램도 붙이고 이미지는 크게 볼 수 있다. 맵을 링크나 코드로 공유해 다른 사람이나 다른 기기에서 열고, PNG, SVG, 텍스트로 내보낸다. 발표 모드, 집중 모드, 5분 발산 타이머, 찾기, 생각 사이 점선 연결, 이미지에서 색 뽑기, 고른 생각으로 새 맵 만들기도 있다. 넓은 여백, 굵은 고딕 제목, 초록, 민트, 연두, 연노랑이 매끈하게 흐르는 밝은 그라데이션, 옅은 그림자의 카드. Mind map, brainstorming tool, similar to XMind or MindMeister.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
@@ -34,7 +34,6 @@ nav{position:sticky;top:0;z-index:5;transition:background .3s}nav.up{background:
 nav .in{display:flex;align-items:center;gap:4px;height:64px}
 nav .logo{margin-right:auto}
 #home .pill{background:var(--pt);color:#16211d}#home .pill:hover{background:color-mix(in srgb,var(--pt) 86%,#16211d)}
-#home .rail .pill{color:var(--ink);background:color-mix(in srgb,var(--ink) 6%,transparent)}#home .rail .pill:hover{background:color-mix(in srgb,var(--ink) 11%,transparent)}
 nav .go2{background:color-mix(in srgb,var(--ink) 7%,transparent);padding:0 20px}
 #home .white{background:#fff;color:#2b3a35;min-height:54px;padding:0 28px;font-size:18px}#home .white:hover{background:#f3fff0}
 .top,.end{position:relative;isolation:isolate;overflow:hidden;color:#16211d;background:linear-gradient(100deg,#fffd9b,#c7ffa8 18%,#8de88d 42%,#9bffb7 72%,#fffd9b)}
@@ -61,8 +60,8 @@ h2.sp:not(.ran) i,.pv:not(.ran) circle,#mv1:not(.ran) .far,#mv3:not(.ran) .dr{tr
 .rv{opacity:0;filter:blur(14px);transform:translateY(36px);transition:opacity .9s ease,filter .9s ease,transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*110ms)}
 .rv.on{opacity:1;filter:none;transform:none}
 @keyframes boing{0%{transform:none}22%{transform:translateY(5px) scale(1.05,.93)}48%{transform:translateY(-34px) scale(.97,1.05)}70%{transform:translateY(0) scale(1.035,.95)}85%{transform:translateY(-7px) scale(1)}100%{transform:none}}
-.end .on h2,.end .on button{transform-origin:50% 100%;animation:boing .85s .8s ease-in-out both}.end .on button{animation-delay:.9s}
-@media(prefers-reduced-motion:reduce){.end .on h2,.end .on button{animation:none}}
+.end .on h2{transform-origin:50% 100%;animation:boing .85s .8s ease-in-out both}
+@media(prefers-reduced-motion:reduce){.end .on h2{animation:none}}
 @media(max-width:640px){.rv{filter:blur(7px)}}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;filter:none;transform:none;transition:none}}
 .win{background:var(--bg);border-radius:10px;overflow:hidden;box-shadow:var(--card);height:clamp(340px,46vw,580px);position:relative}
@@ -89,9 +88,9 @@ summary::after{content:"+";font-size:26px;font-weight:300;color:var(--soft)}deta
 .qs p:nth-child(1){left:0;top:0;width:62%;height:80%;background:linear-gradient(140deg,var(--mint),var(--deep));transform:rotate(-5deg)}
 .qs p:nth-child(2){right:0;top:9%;width:52%;height:76%;background:linear-gradient(200deg,var(--sun),#c7ffa8);transform:rotate(6deg)}
 .qs p:nth-child(3){inset:auto 5% 0;min-height:62%;padding:24px;display:flex;align-items:flex-end;font-weight:600;letter-spacing:-.02em;font-size:clamp(20px,2vw,25px);line-height:1.4;background:light-dark(#ffffff70,#16211da6);box-shadow:var(--edge),0 14px 40px light-dark(#16211d17,#0005);-webkit-backdrop-filter:blur(16px) saturate(1.5);backdrop-filter:blur(16px) saturate(1.5)}
-.pk{width:78%;display:grid;gap:10px}
-.pk div{background:var(--panel);border-radius:7px;box-shadow:var(--card);padding:16px 20px;font-weight:600;display:flex;gap:12px;align-items:center}
-.pk small{display:block;color:var(--soft);font-weight:400;font-size:14px}.pk svg{width:24px;flex:none}
+.pk{width:min(66%,270px);display:grid;gap:9px}
+.pk div{background:var(--panel);border-radius:7px;box-shadow:var(--card);padding:11px 15px;font-size:14px;line-height:1.45;font-weight:600;display:flex;gap:10px;align-items:center}
+.pk small{display:block;color:var(--soft);font-weight:400;font-size:12.5px}.pk svg{width:19px;flex:none}
 .more{padding-bottom:clamp(170px,24vw,370px)}
 .mo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:clamp(56px,8vw,120px)}
 .mo article{background:var(--panel);box-shadow:var(--card);border-radius:10px;padding:32px 32px 0;overflow:hidden;display:flex;flex-direction:column}.mo .wide{grid-column:span 2}
@@ -111,7 +110,7 @@ summary::after{content:"+";font-size:26px;font-weight:300;color:var(--soft)}deta
 .deck div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.deck i{font-style:normal;font-weight:500;font-size:14px;padding:14px 16px 30px;border-radius:7px;background:var(--glass);box-shadow:var(--edge),var(--card)}
 .tiles{align-self:flex-end;margin-bottom:-24px;width:92%;height:238px;overflow:hidden;display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:12px}
 .tiles>div{display:grid;gap:12px;align-content:start}.tiles>div:nth-child(2){gap:0;border-radius:8px;overflow:hidden}.tiles svg{display:block;width:100%;border-radius:8px}
-.tiles p{height:60px;padding:0 16px;display:flex;align-items:center;font-size:14px;font-weight:500;color:#16211d}
+.tiles>div:last-child svg{min-height:238px}.tiles p{height:60px;padding:0 16px;display:flex;align-items:center;font-size:14px;font-weight:500;color:#16211d}
 .tiles>div{transform:translateY(46px);opacity:0;transition:transform .9s cubic-bezier(.2,.8,.2,1),opacity .7s}.tiles>div:nth-child(2){transition-delay:.16s}.tiles>div:nth-child(3){transition-delay:.32s}.ran .tiles>div{transform:none;opacity:1}
 .fz{position:relative;width:100%;height:100%}.fz>*{position:absolute;left:50%;font-style:normal;white-space:nowrap;border-radius:8px}
 .fz i{top:22px;width:132px;height:92px;display:grid;place-items:center;font-size:16px;font-weight:500;color:#16211d;background:linear-gradient(140deg,var(--mint),var(--deep));transform:translateX(-128px) rotate(-5deg);transition:transform 1.1s .3s cubic-bezier(.3,1.3,.5,1)}
@@ -121,14 +120,21 @@ summary::after{content:"+";font-size:26px;font-weight:300;color:var(--soft)}deta
 .fz b{top:100px;padding:20px 26px;font-size:20px;font-weight:600;letter-spacing:-.02em;color:var(--ink);background:light-dark(#ffffff70,#16211da6);box-shadow:var(--edge),0 14px 40px light-dark(#16211d17,#0005);-webkit-backdrop-filter:blur(16px) saturate(1.5);backdrop-filter:blur(16px) saturate(1.5);transform:translate(-50%,0);opacity:1;transition:transform .8s 1.05s cubic-bezier(.2,.8,.2,1),opacity .6s 1.05s}.pv:not(.ran) .fz b{transform:translate(-50%,26px);opacity:0}
 .pv:not(.ran) :is(.tiles>div,.fz>*){transition:none}@media(prefers-reduced-motion:reduce){.tiles>div,.fz>*{transition:none!important}}
 @media(max-width:940px){.mo{grid-template-columns:repeat(2,minmax(0,1fr))}.mo article:nth-child(7),.mo article:nth-child(8){order:1}}
-@media(max-width:640px){.mo{grid-template-columns:minmax(0,1fr)}.mo .wide{grid-column:auto}.mo article:nth-child(n){order:0}.tiles{gap:8px;height:214px}.tiles>div{gap:8px}.tiles p{padding:0 10px;font-size:13px;height:54px}.mo article{padding:26px 24px 0}.pv{margin-inline:-24px;height:250px}.deck{padding:24px 20px 0;height:212px}.deck i{padding:12px 10px 24px;font-size:13px}#mv5{flex-direction:column;height:430px;gap:12px}#mv5>div{flex:none;width:100%}#mv5>div:last-child{flex:none;width:78%}#mv5>.i{transform:rotate(90deg)}}
+@media(max-width:640px){.mo{grid-template-columns:minmax(0,1fr)}.mo .wide{grid-column:auto}.mo article:nth-child(n){order:0}.tiles{gap:8px;height:226px}.tiles svg{height:150px}.tiles>div:last-child svg{height:226px;min-height:0;border-radius:8px 8px 0 0}.tiles>div{gap:8px}.tiles p{padding:0 10px;font-size:13px;height:60px}.mo article{padding:26px 24px 0}.pv{margin-inline:-24px;height:250px}.deck{padding:24px 20px 0;height:212px}.deck i{padding:12px 10px 24px;font-size:13px}#mv5{flex-direction:column;height:430px;gap:12px}#mv5>div{flex:none;width:100%}#mv5>div:last-child{flex:none;width:78%}#mv5>.i{transform:rotate(90deg)}}
 .band{background:var(--gray);padding-block:clamp(170px,24vw,370px)}
-.rail{padding-block:24px 56px;display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-top:clamp(24px,4vw,56px);padding-inline:max(16px,3vw,calc((100% - 1200px)/2 + 3vw));scroll-padding-inline:max(16px,3vw,calc((100% - 1200px)/2 + 3vw))}
-.rail article{flex:0 0 min(252px,70%);scroll-snap-align:start;background:var(--panel);border-radius:10px;box-shadow:var(--card);padding:22px;min-height:276px;display:flex;flex-direction:column;align-items:flex-start}
-.rail article>svg{width:36px;height:36px;margin-bottom:auto}
-.rail span{color:var(--soft);font-weight:400;font-size:14px;margin-top:28px}
-.rail h3{font-size:18px;line-height:1.45;margin:4px 0 18px}
-.rail .pill{padding:0 16px;font-size:15px}
+.rail{--w:clamp(248px,24.5vw,316px);overflow:hidden;overflow:clip;padding-block:60px 44px;margin-top:clamp(8px,1.6vw,24px);touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab}.rail.grab{cursor:grabbing}
+.rail{--f:clamp(28px,13vw,220px);-webkit-mask-image:linear-gradient(90deg,#0000,#0006 calc(var(--f)*.45),#000 var(--f),#000 calc(100% - var(--f)),#0006 calc(100% - var(--f)*.45),#0000);mask-image:linear-gradient(90deg,#0000,#0006 calc(var(--f)*.45),#000 var(--f),#000 calc(100% - var(--f)),#0006 calc(100% - var(--f)*.45),#0000)}
+.track{display:flex;gap:20px;width:max-content;margin-left:50%;will-change:transform}
+.tc{flex:none;width:var(--w);height:var(--w)}
+#home .tc button{position:relative;isolation:isolate;overflow:hidden;width:100%;height:100%;padding:clamp(24px,2.3vw,30px);border-radius:10px;background:var(--panel);box-shadow:var(--card);color:var(--ink);display:flex;flex-direction:column;align-items:flex-start;text-align:left;white-space:normal;cursor:inherit;transition:transform .8s cubic-bezier(.22,1,.36,1),color .5s}
+#home .tc button::before{content:"";position:absolute;inset:0;z-index:-1;opacity:0;transition:opacity .8s ease;background:radial-gradient(85% 46% at 50% 0,#fffffff2,#fff0),linear-gradient(#fbffc4,#e6ffb0 30%,#b4f7a0 58%,#8de88d 80%,#7fdf86)}
+#home .tc.now button{transform:translateY(-32px);color:#16211d;cursor:pointer}#home .tc.now button::before{opacity:1}
+.tc svg{width:38px;height:38px;margin-bottom:auto}
+.tc small{font-size:14px;font-weight:400;color:var(--soft);transition:color .5s}.tc.now small{color:#16211db8}
+.tc strong{font-size:clamp(17px,1.5vw,20px);font-weight:600;line-height:1.45;letter-spacing:-.02em;margin-top:6px}
+.tc em{position:absolute;top:clamp(22px,2.1vw,28px);right:clamp(20px,2vw,26px);font-style:normal;font-size:14px;font-weight:500;line-height:38px;padding:0 15px;border-radius:99px;background:#ffffffa6;color:#16211d;opacity:0;transform:translateY(6px);transition:opacity .5s,transform .6s cubic-bezier(.22,1,.36,1)}.tc.now em{opacity:1;transform:none}
+#tpls>.in:first-child{text-align:center}#sgH{justify-content:center}#tpls .nx{justify-content:center}
+@media(prefers-reduced-motion:reduce){#home .tc button,.tc em{transition:none}}
 .nx{display:flex;justify-content:flex-end;gap:10px}.nx button{padding:0;background:color-mix(in srgb,var(--ink) 9%,transparent)}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:clamp(56px,8vw,120px)}
 .two article{background:var(--panel);box-shadow:var(--card);border-radius:10px;padding:clamp(28px,4vw,52px) clamp(20px,3vw,40px) 0;text-align:center;overflow:hidden;display:flex;flex-direction:column}
@@ -233,6 +239,7 @@ dialog h2 button{font-size:16px;color:var(--soft);letter-spacing:0}
 dialog h3{font-size:16px;margin:22px 0 10px}
 dialog p{margin:10px 0;color:var(--soft);font-size:15px}
 .wrap{display:flex;flex-wrap:wrap;gap:8px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}.seg button{padding:0 20px;font-weight:500;background:color-mix(in srgb,var(--ink) 7%,transparent)}.seg button:hover{background:color-mix(in srgb,var(--ink) 12%,transparent)}#app .seg [aria-pressed=true],.seg [aria-pressed=true],.seg [aria-pressed=true]:hover{background:var(--pt);color:var(--ptink)}#sgH{margin-top:clamp(24px,3vw,36px)}#sgM{margin-bottom:18px}#tpl [data-for][hidden]{display:none}
 #tpl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 20px}#tpl>span{color:var(--soft);font-size:14px;font-weight:400;line-height:44px}#tpl svg{width:19px;height:19px;flex:none}
 @media(max-width:560px){#tpl{grid-template-columns:minmax(0,1fr);gap:2px}#tpl>span{line-height:34px;margin-top:8px}}
 #dMaps .hdr{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:22px 0 14px}#dMaps .hdr h3{margin:0}#svT{flex:none;padding:0 18px;background:var(--tint);color:var(--ptt)}
@@ -256,7 +263,7 @@ dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px;margin:0;
 <nav aria-label="주 메뉴"><div class="in"><button class="logo" data-to="home" aria-label="움틈 홈"><svg class="mk" viewBox="555 386 238 152" fill="none" stroke="currentColor" stroke-width="8.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M675 459V436C675 412 655 396 632 396C620 396 614 402 614 410C614 426 632 438 655 438H695C718 438 736 426 736 410C736 402 730 396 718 396C695 396 675 412 675 436M657 475C648 465 636 461 624 461H606C580 461 562 476 562 496C562 516 580 531 606 531H614C630 531 642 527 654 516L694 479C706 467 718 461 734 461H746C770 461 787 476 787 496C787 517 770 532 746 532H730C717 532 706 530 697 524"/></svg><span><svg class="wm" viewBox="844 386 278 152" fill="none" stroke="currentColor" stroke-width="8.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M911 402C943 402 960 410 960 424S943 446 911 446 862 438 862 424 879 402 911 402zM850 467H971M911 467V492M875 492H947Q960 492 960 505V516Q960 529 947 529H875Q862 529 862 516V505Q862 492 875 492zM1101 404H1020Q1007 404 1007 417V436Q1007 449 1020 449H1101M1007 426H1099M993 471H1116M1018 492H1092Q1105 492 1105 505V516Q1105 529 1092 529H1018Q1005 529 1005 516V505Q1005 492 1018 492z"/></svg></span></button><button data-to="feat">기능</button><button data-to="tpls">시작 틀</button><button id="hMaps">내 맵</button><button class="go2" data-go>맵 열기</button></div></nav>
 <section class="top"><canvas class="wave" aria-hidden="true"></canvas><div class="in"><div class="hd">
   <h1>머릿속 아이디어를<br>가지로 펼쳐 보세요</h1>
-  <p class="desc">디자이너를 위한 마인드맵이에요.<br>떠오르는 대로 가지를 뻗고, 옮기고, 골라 보세요.</p>
+  <p class="desc">디자이너, 기획자, 작가를 위한 마인드맵이에요.<br>떠오르는 대로 가지를 뻗고, 옮기고, 골라 보세요.</p>
   <div class="acts"><button class="big dark" data-new>바로 그려 보기</button><button class="white" id="hIn">받은 맵 열기</button></div>
 </div>  <div class="win" role="img" aria-label="동네 빵집 리브랜딩을 주제로 펼친 예시 마인드맵"><div class="fake" aria-hidden="true"><span>가지 추가</span><span>별표</span><b>질문 카드</b></div></div>
   <div id="cue"><svg viewBox="0 0 32 36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 10 9L26 6"/><path d="m6 19 10 9 10-9"/></svg></div>
@@ -264,7 +271,7 @@ dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px;margin:0;
 <section class="feat in" id="feat">
   <h2 class="rv">생각이 끊기지 않게<br>손은 가볍게</h2>
   <div class="r rv"><span>가지 뻗기</span><div><h3>키보드 두 개로<br>계속 뻗어 나가요</h3><p>Tab을 누르면 아래로, Enter를 누르면 옆으로 가지가 생겨요. 자리는 알아서 잡히고, 마음에 안 들면 끌어서 옮기면 돼요. 새 가지는 부모에서 자라나고, 옮긴 가지는 제자리로 부드럽게 미끄러져요.</p><details><summary>가지를 옮기는 방법</summary><p>빈 곳에 놓으면 그 자리에, 다른 가지 위에 놓으면 그 아래로 들어가요. 흐트러진 자리는 내보내기 메뉴에서 자동으로 정리할 수 있어요.</p></details></div><div class="pic" id="pic1"></div></div>
-  <div class="r rv"><span>질문 카드</span><div><h3>막힐 때는<br>질문을 뽑아 보세요</h3><p>뻔한 답에서 벗어나게 해 줄 질문 24개를 준비했어요. 마음에 드는 질문은 가지로 달아 바로 답을 이어 적을 수 있어요.</p><details><summary>질문 카드 쓰는 방법</summary><p>가지를 하나 고르고 아래쪽 질문 카드를 누르세요. 고른 가지에 대한 질문이 나와요.</p></details></div><div class="pic"><div class="qs"><p></p><p></p><p>정반대로 하면 어떻게 될까?</p></div></div></div>
+  <div class="r rv"><span>질문 카드</span><div><h3>막힐 때는<br>질문을 뽑아 보세요</h3><p>뻔한 답에서 벗어나게 해 줄 질문 48개를 준비했어요. 기획이나 글쓰기 틀로 시작하면 그 일에 맞는 질문이 먼저 나와요. 마음에 드는 질문은 가지로 달아 바로 답을 이어 적을 수 있어요.</p><details><summary>질문 카드 쓰는 방법</summary><p>가지를 하나 고르고 아래쪽 질문 카드를 누르세요. 고른 가지에 대한 질문이 나와요.</p></details></div><div class="pic"><div class="qs"><p></p><p></p><p>정반대로 하면 어떻게 될까?</p></div></div></div>
   <div class="r rv"><span>고른 생각</span><div><h3>실컷 펼친 다음<br>좋은 것만 모아요</h3><p>눈에 띄는 가지에 별표를 달아 두세요. 어느 갈래에서 나온 생각인지까지 한 목록으로 볼 수 있어요.</p><details><summary>색 견본 붙이기</summary><p>가지에 #FFD978처럼 색상 코드를 적으면 바로 옆에 그 색이 보여요.</p></details></div><div class="pic"><div class="pk" id="pk"></div></div></div>
   <div class="r rv"><span>이미지와 픽토그램</span><div><h3>글로 안 되는 느낌은<br>그림으로 붙여요</h3><p>참고 이미지를 가지에 바로 붙여 무드보드처럼 펼쳐 보세요. 주제에는 픽토그램을 달아 한눈에 알아볼 수 있게 해요.</p><details><summary>이미지를 넣는 방법</summary><p>가지를 고르고 이미지 버튼을 누르거나, 파일을 가지 위로 끌어다 놓거나, 복사한 이미지를 붙여넣으세요.</p></details></div><div class="pic" id="pic4"></div></div>
   <div class="r rv"><span>공유와 이어 그리기</span><div><h3>컴퓨터에서 그리고<br>휴대폰에서 이어 가요</h3><p>링크를 보내면 맵이 바로 펼쳐지고, 코드를 붙여넣으면 편집할 수 있는 맵이 그대로 옮겨져요.</p><details><summary>받은 맵을 여는 방법</summary><p>내 맵을 열고 ‘받은 맵 열기’ 칸에 링크나 코드를 붙여넣으세요. 먼저 맵을 보여 주고, 원하면 내 맵으로 담아요.</p></details></div><div class="pic"><div class="pk" id="pk2"></div></div></div>
@@ -279,17 +286,17 @@ dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px;margin:0;
   <article class="rv" style="--i:2"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5a2.500 2.500 0 1 0 0 5 2.500 2.500 0 0 0 0-5zM17 14a2.500 2.500 0 1 0 0 5 2.500 2.500 0 0 0 0-5zM9.500 9l.4.4M11.700 11.200l.6.6M14.100 13.600l.5.500"/></svg>잇기</span><h3>멀리 있는 생각을<br>점선으로</h3><p>서로 다른 갈래에서 닮은 점을 찾았다면 이어 보세요. 새 아이디어는 그 사이에서 나와요.</p><div class="pv" id="mv3" aria-hidden="true"></div></article>
   <article class="rv" style="--i:0"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.500c3.600 4.200 5.800 7.200 5.800 10.200a5.800 5.800 0 0 1-11.600 0c0-3 2.200-6 5.800-10.200zM9.300 14.200a2.800 2.800 0 0 0 2.500 2.700"/></svg>색 뽑기</span><h3>사진 한 장에서<br>다섯 가지 색</h3><p>붙여 둔 이미지에서 많이 쓰인 색을 골라 색상 코드와 함께 가지로 달아 줘요.</p><div class="pv" id="mv4" aria-hidden="true"></div></article>
   <article class="rv wide" style="--i:1"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v9H4zM14 4h6v5h-6zM14 12h6v8h-6zM4 16h7v4H4z"/></svg>무드보드</span><h3>이미지와 색만 한 화면에 모아 봐요</h3><p>맵 곳곳에 붙여 둔 이미지와 색이 저절로 모여요. 색을 누르면 색상 코드가 복사돼요.</p><div class="pv" id="mv6" aria-hidden="true"><div class="tiles">
-    <div><svg viewBox="0 0 200 150"><path d="M0 0h200v150H0z" fill="#fffd9b"/><circle cx="142" cy="56" r="21" fill="#ffffff"/><path d="M0 98C50 72 110 112 200 84v66H0z" fill="#9bffb7"/><path d="M0 118c60-16 110 20 200-6v38H0z" fill="#8de88d"/></svg><svg viewBox="0 0 200 150"><path d="M0 0h200v150H0z" fill="#16211d"/><circle cx="100" cy="75" r="42" fill="#cde88d"/></svg></div>
+    <div><svg viewBox="0 0 200 150" preserveAspectRatio="xMaxYMid slice"><path d="M0 0h200v150H0z" fill="#fffd9b"/><circle cx="142" cy="56" r="21" fill="#ffffff"/><path d="M0 98C50 72 110 112 200 84v66H0z" fill="#9bffb7"/><path d="M0 118c60-16 110 20 200-6v38H0z" fill="#8de88d"/></svg><svg viewBox="0 0 200 150" preserveAspectRatio="xMidYMid slice"><path d="M0 0h200v150H0z" fill="#16211d"/><circle cx="100" cy="75" r="42" fill="#cde88d"/></svg></div>
     <div><p style="background:#FFFD9B">#FFFD9B</p><p style="background:#CDE88D">#CDE88D</p><p style="background:#8DE88D">#8DE88D</p><p style="background:#16211D;color:#ffffff">#16211D</p></div>
-    <div><svg viewBox="0 0 200 250"><path d="M0 0h200v250H0z" fill="#c7ffa8"/><path d="M50 250V112a50 50 0 0 1 100 0v138z" fill="#ffffff"/><path d="M100 250v-92M100 200c-26 0-34-16-34-34 22 0 34 12 34 34zM100 182c0-22 12-36 34-36 0 22-12 36-34 36z" fill="#8de88d" stroke="#16211d" stroke-width="2.500"/></svg></div>
+    <div><svg viewBox="0 0 200 250" preserveAspectRatio="xMidYMid slice"><path d="M0 0h200v250H0z" fill="#c7ffa8"/><g transform="translate(16 40) scale(.84)"><path d="M100 186c0-24-3-40 1-66" fill="none" stroke="#4fae59" stroke-width="5" stroke-linecap="round"/><path d="M101 126c-3-30 14-49 45-50 3 30-14 50-45 50z" fill="#62cc6a"/><path d="M100 150c0-23-15-37-42-37 0 24 15 38 42 37z" fill="#8de88d"/><path d="M104 122c8-13 17-23 28-32M96 146c-7-10-15-17-24-22" fill="none" stroke="#c7ffa8" stroke-width="2.500" stroke-linecap="round"/><path d="M68 196h64l-6 54H74z" fill="#ffffff"/><rect x="62" y="182" width="76" height="17" rx="5" fill="#ffffff"/></g></svg></div>
   </div></div></article>
   <article class="rv wide" style="--i:0"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l2.500 5.200 5.700.8-4.100 4 1 5.700-5.100-2.700-5.100 2.700 1-5.700-4.100-4 5.700-.8z"/></svg>고른 생각으로 새 맵</span><h3>별표 단 생각만 모아 다시 시작해요</h3><p>실컷 펼친 맵은 그대로 두고, 마음에 든 생각만 담은 새 맵에서 다음 단계를 이어 가요.</p><div class="pv" id="mv5" aria-hidden="true"><div></div><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg><div></div></div></article>
   <article class="rv" style="--i:1"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6.500a5.500 5.500 0 1 0 0 11 5.500 5.500 0 0 0 0-11zM15 6.500a5.500 5.500 0 1 0 0 11 5.500 5.500 0 0 0 0-11z"/></svg>억지로 잇기</span><h3>이 둘을 합치면<br>무엇이 될까요?</h3><p>멀리 떨어진 생각 두 개를 뽑아 줘요. 합쳐서 떠오른 답은 새 가지가 돼요.</p><div class="pv" id="mv7" aria-hidden="true"><div class="fz"><i>비 오는 날</i><i>도서관</i><b>빗소리 열람실</b></div></div></article>
   </div>
 </section>
 <section class="band" id="tpls">
-  <div class="in"><h2 class="rv">빈 종이가 막막하다면,<br>틀에서 시작하세요</h2></div>
-  <div class="rail" id="rail" tabindex="0" aria-label="시작 틀"></div>
+  <div class="in"><h2 class="rv">빈 종이가 막막하다면,<br>틀에서 시작하세요</h2><div class="seg rv" id="sgH" role="group" aria-label="하는 일"></div></div>
+  <div class="rail rv" id="rail" role="group" aria-label="시작 틀"><div class="track" id="track"></div></div>
   <div class="in"><div class="nx"><button id="rP" aria-label="이전 틀"><svg class="i" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button><button id="rN" aria-label="다음 틀"><svg class="i" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button></div></div>
   <div class="in" style="margin-top:clamp(170px,24vw,370px)"><h2 class="rv">다음 작업으로<br>그대로 가져가요</h2>
   <div class="two"><article class="rv"><h3>디자인 툴에<br>바로 붙여넣기</h3><p>SVG로 복사하면 선과 글자가 살아 있는 채로 옮겨져요. PNG로도 저장할 수 있어요.</p><div class="sel" aria-hidden="true"><div id="selp"><i></i><i></i><i></i><i></i></div></div></article>
@@ -340,7 +347,7 @@ dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px;margin:0;
 </div>
 <div id="toast" role="status" hidden></div>
 
-<dialog id="dMaps" aria-label="내 맵"><h2>내 맵 <button data-x>닫기</button></h2><ul id="list"></ul><div class="hdr"><h3>새 맵 시작하기</h3><button id="svT">지금 맵을 틀로 저장</button></div><div id="tpl"></div>
+<dialog id="dMaps" aria-label="내 맵"><h2>내 맵 <button data-x>닫기</button></h2><ul id="list"></ul><div class="hdr"><h3>새 맵 시작하기</h3><button id="svT">지금 맵을 틀로 저장</button></div><div class="seg" id="sgM" role="group" aria-label="하는 일"></div><div id="tpl"></div>
   <h3>받은 맵 열기</h3><input class="line" id="inCode" aria-label="받은 링크나 코드" placeholder="링크나 코드를 붙여넣으세요" autocomplete="off" spellcheck="false"><div class="wrap"><button class="main" id="inGo">맵 보기</button></div><p id="inMsg" role="status" hidden></p></dialog>
 <dialog id="dShare" aria-label="공유"><h2>공유 <button data-x>닫기</button></h2>
   <section><div class="hdr"><h3>링크로 보여주기</h3><button class="main" id="shMake"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4.500 4.500 0 0 0 6.400 0l3-3a4.500 4.500 0 0 0-6.400-6.400L11.500 6M14 10a4.500 4.500 0 0 0-6.400 0l-3 3a4.500 4.500 0 0 0 6.400 6.400l1.500-1.400"/></svg>링크 만들기</button><button class="main" id="shCopy" hidden>링크 복사</button></div><p id="shInfo"></p><input class="line" id="shUrl" aria-label="공유 링크" readonly hidden>
@@ -368,13 +375,17 @@ dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px;margin:0;
 const $=i=>document.getElementById(i),cv=$('cv'),ed=$('ed');
 /* 앞의 네 칸은 예전 맵의 색 번호와 이어진다. LINE은 흰 바탕에서도 보이게 같은 색을 조금 진하게 한 선 색 */
 const COL=['#8de88d','#9bffb7','#fffd9b','#cde88d','#c7ffa8'],LINE=['#62cc6a','#5fdc8c','#ebe04e','#afcb58','#97dc68'],CN=['초록','민트','노랑','올리브','연두'];
-const I={전구:'M9 18h6M10 21.5h4M12 2.5a6.5 6.5 0 0 0-4 11.6c.8.7 1 1.4 1 2.4h6c0-1 .2-1.700 1-2.400A6.500 6.500 0 0 0 12 2.500z',연필:'M4 20l1-4.500L16.500 4a2 2 0 0 1 3 0l.500.500a2 2 0 0 1 0 3L8.500 19 4 20zM14 6.500l3.500 3.500',팔레트:'M12 3a9 9 0 1 0 0 18c1.500 0 2-1 1.600-2.200-.5-1.500.4-2.800 2-2.800H18a3 3 0 0 0 3-3c0-5.500-4-10-9-10zM7.500 12h.01M9.500 7.800h.01M14.500 7.800h.01',사람:'M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21c0-4 3.500-6.500 8-6.500s8 2.500 8 6.500',사람들:'M9 11a3.500 3.500 0 1 0 0-7 3.500 3.500 0 0 0 0 7zM2.500 20c0-3.500 2.800-5.500 6.500-5.500s6.500 2 6.500 5.500M16 4.500a3.500 3.500 0 0 1 0 6.300M18 15c2.200.700 3.500 2.500 3.500 5',가게:'M4 10v10.500h16V10M3 9l2-5.500h14L21 9a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0zM9.500 20.500V15h5v5.500',소파:'M5 11V8a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3M3 13a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v5H3zM6 18v2M18 18v2',건물:'M4 21V5l9-2v18M13 9l7 2v10M2 21h20M7.500 8.500h2M7.500 12.500h2M7.500 16.500h2M16.500 14h.500M16.500 17.500h.500',상자:'M12 2.500l8.500 4.700v9.600L12 21.500l-8.500-4.700V7.200L12 2.500zM3.500 7.200L12 12l8.500-4.800M12 12v9.500',이름표:'M3 4v8l9 9 9-9-9-9H4a1 1 0 0 0-1 1zM7.500 7.500h.01',휴대폰:'M8 2.500h8a2 2 0 0 1 2 2v15a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2v-15a2 2 0 0 1 2-2zM11 18.500h2',화면:'M3 4h18v12.500H3zM8.500 21h7M12 16.500V21',하트:'M12 20.500S3 15 3 8.800A4.800 4.800 0 0 1 12 6.500a4.800 4.800 0 0 1 9 2.300c0 6.200-9 11.700-9 11.700z',별:'M12 3l2.700 5.700 6.300.8-4.600 4.300 1.200 6.200L12 17l-5.600 3 1.200-6.200L3 9.500l6.300-.8z',목표:'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 16.500a4.500 4.500 0 1 0 0-9 4.500 4.500 0 0 0 0 9zM12 12h.01',깃발:'M5 21.500V3M5 4h13l-3 4.500 3 4.500H5',돋보기:'M10.500 17.500a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM15.500 15.500L21 21',말풍선:'M4 4h16v12h-9l-5 4.500V16H4z',물음표:'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM9.300 9.300a2.800 2.800 0 1 1 4 2.500c-.9.400-1.300 1-1.300 2M12 16.800h.01',시계:'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3.500 2',달력:'M4 5h16v15.500H4zM4 10h16M8 2.500V6M16 2.500V6',지도핀:'M12 21.500S5 15 5 9.500a7 7 0 0 1 14 0c0 5.500-7 12-7 12zM12 12a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5z',집:'M3.500 11L12 3.500l8.500 7.500M5.500 9.500v11h13v-11M10 20.500V14.500h4v6',카메라:'M3 7h4.500L9 4.500h6L16.500 7H21v12.500H3zM12 16.500a3.500 3.500 0 1 0 0-7 3.500 3.500 0 0 0 0 7z',책:'M12 6.500C10 5 7 4.500 3 4.500v14c4 0 7 .5 9 2 2-1.500 5-2 9-2v-14c-4 0-7 .5-9 2zM12 6.500v14',컵:'M5 8h12v7a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5zM17 10h1.500a2.500 2.500 0 0 1 0 5H17M9 2.500V5M13 2.500V5',잎:'M5 19C3 10 9 4 20 4c0 11-6 17-15 15zM4 21c2-5 5-8 10-11',번개:'M13 2.500L4.500 13.500H11l-1 8 8.500-11H12z',음악:'M9 18V5l11-2v13M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM20 16a3 3 0 1 1-6 0 3 3 0 0 1 6 0z',순환:'M20 11a8 8 0 0 0-14-4.500L3.500 9M3.500 4v5h5M4 13a8 8 0 0 0 14 4.500l2.500-2.500M20.500 20v-5h-5',포스터:'M5 3h14v18H5zM8.500 7h7M8.500 10.500h4M8.500 17.500h7',선물:'M4 11h16v10H4zM3 7h18v4H3zM12 7v14M12 7C9 7 7 6 7 4.500S10.500 2.500 12 7zM12 7c3 0 5-1 5-2.500S13.500 2.500 12 7z',얼굴:'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM8.500 14.500c1.800 2.300 5.200 2.300 7 0M9 9.500h.01M15 9.500h.01',액자:'M3 8h18v12H3zM9 8l3-5 3 5M6 17l4-4 3 3 2-2 3 3',뒤집기:'M7 4v15M3.500 15.500L7 19l3.500-3.500M17 20V5M13.500 8.500L17 5l3.500 3.500'};
-const ICO={'빈 맵':'연필','브랜드':'이름표','제품 디자인':'상자','화면 UX':'휴대폰','SCAMPER':'순환','육하원칙':'물음표','뜻밖의 주제':'번개','실내 디자인':'소파','건축 디자인':'건물','무드보드':'팔레트','이름 짓기':'말풍선','페르소나':'사람','사용자 여정':'지도핀','포트폴리오':'책','작업 회고':'시계','포스터·편집':'포스터','패키지':'선물','캐릭터':'얼굴','전시·팝업':'액자','반대로 생각하기':'뒤집기','클라이언트 미팅':'사람들'};
+const I={전구:'M9 18h6M10 21.5h4M12 2.5a6.5 6.5 0 0 0-4 11.6c.8.7 1 1.4 1 2.4h6c0-1 .2-1.700 1-2.400A6.500 6.500 0 0 0 12 2.500z',연필:'M4 20l1-4.500L16.500 4a2 2 0 0 1 3 0l.500.500a2 2 0 0 1 0 3L8.500 19 4 20zM14 6.500l3.500 3.500',팔레트:'M12 3a9 9 0 1 0 0 18c1.500 0 2-1 1.600-2.200-.5-1.500.4-2.800 2-2.800H18a3 3 0 0 0 3-3c0-5.500-4-10-9-10zM7.500 12h.01M9.500 7.800h.01M14.500 7.800h.01',사람:'M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21c0-4 3.500-6.500 8-6.500s8 2.500 8 6.500',사람들:'M9 11a3.500 3.500 0 1 0 0-7 3.500 3.500 0 0 0 0 7zM2.500 20c0-3.500 2.800-5.500 6.500-5.500s6.500 2 6.500 5.500M16 4.500a3.500 3.500 0 0 1 0 6.300M18 15c2.200.700 3.500 2.500 3.500 5',가게:'M4 10v10.500h16V10M3 9l2-5.500h14L21 9a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0zM9.500 20.500V15h5v5.500',소파:'M5 11V8a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3M3 13a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v5H3zM6 18v2M18 18v2',건물:'M4 21V5l9-2v18M13 9l7 2v10M2 21h20M7.500 8.500h2M7.500 12.500h2M7.500 16.500h2M16.500 14h.500M16.500 17.500h.500',상자:'M12 2.500l8.500 4.700v9.600L12 21.500l-8.500-4.700V7.200L12 2.500zM3.500 7.200L12 12l8.500-4.800M12 12v9.500',이름표:'M3 4v8l9 9 9-9-9-9H4a1 1 0 0 0-1 1zM7.500 7.500h.01',휴대폰:'M8 2.500h8a2 2 0 0 1 2 2v15a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2v-15a2 2 0 0 1 2-2zM11 18.500h2',화면:'M3 4h18v12.500H3zM8.500 21h7M12 16.500V21',하트:'M12 20.500S3 15 3 8.800A4.800 4.800 0 0 1 12 6.500a4.800 4.800 0 0 1 9 2.300c0 6.200-9 11.700-9 11.700z',별:'M12 3l2.700 5.700 6.300.8-4.600 4.300 1.200 6.200L12 17l-5.600 3 1.200-6.200L3 9.500l6.300-.8z',목표:'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 16.500a4.500 4.500 0 1 0 0-9 4.500 4.500 0 0 0 0 9zM12 12h.01',깃발:'M5 21.500V3M5 4h13l-3 4.500 3 4.500H5',돋보기:'M10.500 17.500a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM15.500 15.500L21 21',말풍선:'M4 4h16v12h-9l-5 4.500V16H4z',물음표:'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM9.300 9.300a2.800 2.800 0 1 1 4 2.500c-.9.400-1.300 1-1.300 2M12 16.800h.01',시계:'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3.500 2',달력:'M4 5h16v15.500H4zM4 10h16M8 2.500V6M16 2.500V6',지도핀:'M12 21.500S5 15 5 9.500a7 7 0 0 1 14 0c0 5.500-7 12-7 12zM12 12a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5z',집:'M3.500 11L12 3.500l8.500 7.500M5.500 9.500v11h13v-11M10 20.500V14.500h4v6',카메라:'M3 7h4.500L9 4.500h6L16.500 7H21v12.500H3zM12 16.500a3.500 3.500 0 1 0 0-7 3.500 3.500 0 0 0 0 7z',책:'M12 6.500C10 5 7 4.500 3 4.500v14c4 0 7 .5 9 2 2-1.500 5-2 9-2v-14c-4 0-7 .5-9 2zM12 6.500v14',컵:'M5 8h12v7a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5zM17 10h1.500a2.500 2.500 0 0 1 0 5H17M9 2.500V5M13 2.500V5',잎:'M5 19C3 10 9 4 20 4c0 11-6 17-15 15zM4 21c2-5 5-8 10-11',번개:'M13 2.500L4.500 13.500H11l-1 8 8.500-11H12z',음악:'M9 18V5l11-2v13M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM20 16a3 3 0 1 1-6 0 3 3 0 0 1 6 0z',순환:'M20 11a8 8 0 0 0-14-4.500L3.500 9M3.500 4v5h5M4 13a8 8 0 0 0 14 4.500l2.500-2.500M20.500 20v-5h-5',포스터:'M5 3h14v18H5zM8.500 7h7M8.500 10.500h4M8.500 17.500h7',선물:'M4 11h16v10H4zM3 7h18v4H3zM12 7v14M12 7C9 7 7 6 7 4.500S10.500 2.500 12 7zM12 7c3 0 5-1 5-2.500S13.500 2.500 12 7z',얼굴:'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM8.500 14.500c1.800 2.300 5.200 2.300 7 0M9 9.500h.01M15 9.500h.01',액자:'M3 8h18v12H3zM9 8l3-5 3 5M6 17l4-4 3 3 2-2 3 3',지구:'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM3 12h18M12 3c-5.500 5.500-5.500 12.500 0 18M12 3c5.500 5.500 5.500 12.500 0 18',뒤집기:'M7 4v15M3.500 15.500L7 19l3.500-3.500M17 20V5M13.500 8.500L17 5l3.500 3.500'};
+const ICO={'빈 맵':'연필','브랜드':'이름표','제품 디자인':'상자','화면 UX':'휴대폰','SCAMPER':'순환','육하원칙':'물음표','뜻밖의 주제':'번개','실내 디자인':'소파','건축 디자인':'건물','무드보드':'팔레트','이름 짓기':'말풍선','페르소나':'사람','사용자 여정':'지도핀','포트폴리오':'책','작업 회고':'시계','포스터·편집':'포스터','패키지':'선물','캐릭터':'얼굴','전시·팝업':'액자','반대로 생각하기':'뒤집기','클라이언트 미팅':'사람들','서비스 기획':'전구','문제 정의':'돋보기','행사·캠페인':'달력','기획서 뼈대':'화면','이야기 구조':'책','등장인물':'사람들','세계관':'지구','에세이 글감':'컵','콘텐츠 기획':'포스터','영상 기획':'카메라','경쟁 서비스 비교':'깃발','사용자 인터뷰':'말풍선','우선순위 정하기':'목표','출시 준비':'번개','시 쓰기':'잎','그림책':'액자','웹소설·웹툰':'휴대폰','대본·시나리오':'말풍선','여행 글':'지도핀','리뷰·비평':'별'};
 const icon=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${I[k]}"/></svg>`;
 const any=a=>a[Math.floor(Math.random()*a.length)];
-const tpl=k=>{const r=parse(k==='뜻밖의 주제'?mix()+'\n\t처음 떠오른 모습\n\t누가 쓸까\n\t어떤 느낌일까\n\t뜻밖의 쓸모\n\t이름을 붙인다면':TPL[k]);if(k!=='빈 맵')r.ico=ICO[k];return r};
+const tpl=k=>{const r=parse(k==='뜻밖의 주제'?mix()+(kind==='w'?'\n\t처음 떠오른 장면\n\t누가 나올까\n\t어떤 사연이 있을까\n\t뜻밖의 사건\n\t첫 문장을 쓴다면':'\n\t처음 떠오른 모습\n\t누가 쓸까\n\t어떤 느낌일까\n\t뜻밖의 쓸모\n\t이름을 붙인다면'):TPL[k]);if(k!=='빈 맵')r.ico=ICO[k];const f=GRP.find(g=>g[1].includes(k))?.[2]||'',w=f.length===1?f:kind;if(f||w!=='d')r.kd=w;return r};
 const FF='"Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif',F={d:FF,b:FF};
-const Q=['정반대로 하면 어떻게 될까?','다섯 살 아이에게는 어떻게 보여줄까?','하나만 남긴다면 무엇일까?','소리로 바꾸면 어떤 소리일까?','만졌을 때 어떤 느낌이어야 할까?','백 배로 크게 만들면?','손톱만 하게 줄이면?','전혀 다른 업계라면 어떻게 풀까?','이걸 싫어할 사람은 누구이고, 왜일까?','색 하나로만 표현한다면?','글자 없이 전하려면?','10년 뒤에도 남아 있을 부분은?','예산이 0원이라면?','무엇과 무엇을 합칠 수 있을까?','순서를 거꾸로 뒤집으면?','사용자가 직접 완성하게 한다면?','동물이라면 어떤 동물일까?','가장 뻔한 답은? 그다음 답은?','자연에서 닮은 것을 찾는다면?','밤에 쓰면 무엇이 달라질까?','처음 3초 동안 무엇을 느껴야 할까?','실패작처럼 보이게 만든다면?','움직인다면 어떻게 움직일까?','버려진 뒤에는 무엇이 될까?'];
+/* 디자인 질문은 디자인 틀에서, 기획과 글쓰기 질문은 그 틀에서 먼저 나온다 */
+const QK={d:['만졌을 때 어떤 느낌이어야 할까?','백 배로 크게 만들면?','손톱만 하게 줄이면?','색 하나로만 표현한다면?','글자 없이 전하려면?','움직인다면 어떻게 움직일까?'],
+p:['이걸 안 하면 무슨 일이 생길까?','가장 먼저 써 볼 한 사람은 누구일까?','한 문장으로 설명한다면?','일주일 안에 해 볼 수 있는 가장 작은 방법은?','잘됐다는 걸 무엇으로 알 수 있을까?','사람들은 지금 이 문제를 어떻게 견디고 있을까?','기능 하나만 남긴다면 무엇일까?','반대하는 사람은 뭐라고 말할까?','친구에게 추천한다면 뭐라고 할까?','당연하다고 믿고 있는 것은 무엇일까?','1년 뒤에도 계속 쓰게 하는 것은?','돈을 내고서라도 쓸 이유가 있을까?'],
+w:['주인공이 끝까지 숨기는 것은?','이 장면에서 들리는 소리는?','가장 원하는 것을 잃는다면?','다른 인물의 눈으로 본다면?','첫 문장에서 바로 사건이 터진다면?','결말부터 거꾸로 쓴다면?','하지 못한 말은 무엇일까?','이 일이 하필 오늘 일어난 이유는?','날씨가 바뀌면 이야기도 바뀔까?','대사 한 줄로만 보여준다면?','독자가 배신당했다고 느낄 순간은?','10년 뒤 이 인물은 무엇을 후회할까?']};
+const Q=['정반대로 하면 어떻게 될까?','다섯 살 아이에게는 어떻게 보여줄까?','하나만 남긴다면 무엇일까?','소리로 바꾸면 어떤 소리일까?','전혀 다른 업계라면 어떻게 풀까?','이걸 싫어할 사람은 누구이고, 왜일까?','10년 뒤에도 남아 있을 부분은?','예산이 0원이라면?','무엇과 무엇을 합칠 수 있을까?','순서를 거꾸로 뒤집으면?','사용자가 직접 완성하게 한다면?','동물이라면 어떤 동물일까?','가장 뻔한 답은? 그다음 답은?','자연에서 닮은 것을 찾는다면?','밤에 쓰면 무엇이 달라질까?','처음 3초 동안 무엇을 느껴야 할까?','실패작처럼 보이게 만든다면?','버려진 뒤에는 무엇이 될까?'];
 const TPL={
 '빈 맵':'새 주제',
 '브랜드':'브랜드 이름\n\t성격\n\t\t사람이라면\n\t고객\n\t\t하루 일과\n\t시각 요소\n\t\t색\n\t\t서체\n\t\t형태\n\t목소리\n\t경쟁 브랜드\n\t닿는 곳',
@@ -395,10 +406,42 @@ const TPL={
 '전시·팝업':'어떤 자리인가\n\t입구\n\t\t멈춰 서는 이유\n\t동선\n\t머무는 곳\n\t\t만져 보는 것\n\t\t쉬어 가는 곳\n\t사진 찍는 곳\n\t가져가는 것',
 '반대로 생각하기':'가장 나쁘게 만든다면\n\t최악의 방법\n\t\t하나\n\t\t둘\n\t그게 나쁜 이유\n\t뒤집으면\n\t당장 해 볼 것',
 '클라이언트 미팅':'프로젝트 이름\n\t원하는 것\n\t걱정하는 것\n\t일정과 예산\n\t정해진 것\n\t다시 물어볼 것',
-'작업 회고':'끝낸 작업\n\t좋았던 것\n\t아쉬운 것\n\t새로 배운 것\n\t고마운 사람\n\t다음에 해 볼 것'};
+'작업 회고':'끝낸 작업\n\t좋았던 것\n\t아쉬운 것\n\t새로 배운 것\n\t고마운 사람\n\t다음에 해 볼 것',
+'서비스 기획':'어떤 서비스인가\n\t누구의 어떤 불편\n\t한 문장 소개\n\t꼭 있어야 할 기능\n\t\t처음 버전\n\t\t나중에\n\t지금은 어떻게 해결하나\n\t다시 찾는 이유\n\t돈이 되는 방법',
+'문제 정의':'풀고 싶은 문제\n\t누가 겪는가\n\t언제 가장 불편한가\n\t왜 생기는가\n\t\t겉으로 보이는 이유\n\t\t진짜 이유\n\t지금까지 해 본 것\n\t풀리면 달라지는 것\n\t아직 모르는 것',
+'행사·캠페인':'무엇을 알리는 자리인가\n\t부르고 싶은 사람\n\t한 줄 메시지\n\t사람들이 하는 일\n\t\t오기 전\n\t\t그날\n\t\t다녀간 뒤\n\t알리는 곳\n\t일정과 예산\n\t잘됐다는 기준',
+'기획서 뼈대':'기획서 제목\n\t왜 지금인가\n\t목표\n\t대상\n\t핵심 아이디어\n\t실행 방법\n\t\t할 일\n\t\t일정\n\t예산과 사람\n\t걱정되는 점',
+'이야기 구조':'한 줄로 말하면\n\t평범한 하루\n\t사건의 시작\n\t점점 커지는 어려움\n\t\t첫 번째 실패\n\t\t더 큰 실패\n\t가장 어두운 순간\n\t마지막 선택\n\t달라진 세계',
+'등장인물':'이 인물은 누구\n\t간절히 원하는 것\n\t두려워하는 것\n\t숨기는 것\n\t말투와 버릇\n\t지나온 일\n\t얽힌 사람들\n\t\t내 편\n\t\t부딪히는 사람\n\t이야기 끝의 모습',
+'세계관':'어떤 세계인가\n\t지금과 다른 한 가지\n\t장소\n\t\t중심\n\t\t가장자리\n\t지켜야 하는 규칙\n\t사는 사람들\n\t힘을 가진 쪽\n\t잊힌 역사\n\t평범한 하루',
+'에세이 글감':'요즘 마음에 남은 일\n\t그날의 장면\n\t\t보인 것\n\t\t들린 것\n\t그때의 마음\n\t떠오르는 옛 기억\n\t새로 알게 된 것\n\t독자에게 건넬 말\n\t첫 문장',
+'콘텐츠 기획':'어떤 이야기를 전할까\n\t볼 사람\n\t꾸준히 다룰 주제\n\t첫 줄로 붙잡기\n\t형식\n\t\t글\n\t\t이미지\n\t\t짧은 영상\n\t올리는 곳과 주기\n\t저장하고 싶은 이유',
+'영상 기획':'무엇을 보여 줄까\n\t첫 5초\n\t꼭 담을 장면\n\t\t여는 장면\n\t\t가장 센 장면\n\t\t닫는 장면\n\t말과 자막\n\t소리와 음악\n\t찍는 곳과 준비물\n\t제목과 대표 이미지',
+'경쟁 서비스 비교':'우리와 비교할 곳\n\t누가 쓰는가\n\t잘하는 것\n\t아쉬운 것\n\t\t사람들의 불만\n\t\t빠진 기능\n\t가격\n\t배울 점\n\t우리만 할 수 있는 것',
+'사용자 인터뷰':'무엇을 알고 싶은가\n\t만날 사람\n\t편하게 여는 질문\n\t최근에 겪은 일\n\t\t언제였는지\n\t\t어떻게 했는지\n\t가장 답답했던 순간\n\t왜 그랬는지 한 번 더\n\t뜻밖에 들은 말',
+'우선순위 정하기':'정해야 할 일\n\t지금 꼭 할 것\n\t작게 먼저 해 볼 것\n\t나중에 할 것\n\t안 하기로 한 것\n\t고르는 기준\n\t\t효과\n\t\t드는 힘',
+'출시 준비':'내놓을 것\n\t남은 일\n\t\t꼭 끝낼 것\n\t\t미뤄도 되는 것\n\t소개하는 한 문장\n\t처음 알릴 사람\n\t생길 수 있는 문제\n\t첫 주에 볼 숫자\n\t도와줄 사람',
+'시 쓰기':'붙잡고 싶은 순간\n\t눈에 보인 것\n\t들린 소리\n\t손끝의 느낌\n\t닮은 것\n\t\t전혀 다른 사물\n\t\t오래된 기억\n\t되풀이할 말\n\t끝내 말하지 않을 것',
+'그림책':'누구에게 읽어 줄까\n\t주인공\n\t\t생김새\n\t\t작은 고민\n\t첫 장면\n\t세 번 되풀이되는 일\n\t책장을 넘기면 놀랄 것\n\t그림으로만 말할 것\n\t마지막 장면',
+'웹소설·웹툰':'한 줄 소개\n\t주인공이 가진 힘\n\t이루려는 것\n\t1화에서 터지는 일\n\t맞서는 인물\n\t다음 화가 궁금한 이유\n\t\t숨긴 비밀\n\t\t끊는 장면\n\t독자가 통쾌한 순간',
+'대본·시나리오':'이 장면에서 바뀌는 것\n\t장소와 시간\n\t나오는 인물\n\t\t원하는 것\n\t\t감추는 것\n\t부딪히는 이유\n\t말 대신 보여 줄 행동\n\t꼭 남길 대사\n\t다음 장면으로 넘기는 것',
+'여행 글':'어디에 다녀왔나\n\t도착한 순간\n\t길을 잃은 이야기\n\t만난 사람\n\t냄새와 맛\n\t계획과 달랐던 것\n\t가져온 물건\n\t돌아와서 달라진 것',
+'리뷰·비평':'무엇을 보았나\n\t첫인상\n\t마음에 남은 장면\n\t좋았던 이유\n\t아쉬웠던 이유\n\t떠오르는 다른 작품\n\t만든 사람이 하려던 말\n\t누구에게 권할까'};
 const MIX=[['비 오는 날의','새벽 3시의','할머니를 위한','혼자 쓰는','접어서 들고 다니는','소리 나는','100년 쓰는','바닷가의','느리게 움직이는','선물하고 싶은','고양이와 함께 쓰는','빛으로 만든'],['의자','서점','알람 시계','도시락','버스 정류장','명함','우산','동네 지도','화분','엽서','놀이터','가방']];
-const mix=()=>MIX.map(any).join(' '),isMix=t=>MIX[0].some(a=>t.startsWith(a+' ')&&MIX[1].includes(t.slice(a.length+1)));
-const GRP={'가볍게 시작':['빈 맵','뜻밖의 주제'],'디자인':['브랜드','제품 디자인','화면 UX','실내 디자인','건축 디자인','포스터·편집','패키지','캐릭터','전시·팝업','무드보드','이름 짓기'],'사람 이해하기':['페르소나','사용자 여정'],'생각 넓히기':['SCAMPER','육하원칙','반대로 생각하기'],'정리하기':['클라이언트 미팅','포트폴리오','작업 회고']};
+const MIXK={d:MIX,p:[['혼자 사는 사람을 위한','하루 10분짜리','동네 사람끼리 하는','비 오는 날에만 여는','초보자를 위한','부모님과 함께하는','말없이 쓰는','한 달만 여는','버려진 것으로 만드는','퇴근길에 즐기는','실패를 나누는','계절마다 바뀌는'],['모임','구독 서비스','배달 서비스','축제','팝업 스토어','산책 앱','뉴스레터','수업','중고 장터','여행 상품','전시','캠페인']],
+w:[['아무도 읽지 않은','마지막 열차에서 주운','30년 만에 도착한','거짓말로 시작된','눈이 그치지 않는','이름을 잊어버린','할머니가 숨겨 둔','하루만 열리는','서로 모르는 척하는','바다가 보이지 않는','말을 하기 시작한','돌려주지 못한'],['편지','섬','우산','이웃','도서관','사진 한 장','약속','고양이','여름 방학','열쇠','식당','일기장']]};
+const mix=(k=kind)=>MIXK[k].map(any).join(' '),isMix=t=>Object.values(MIXK).some(M=>M[0].some(a=>t.startsWith(a+' ')&&M[1].includes(t.slice(a.length+1))));
+/* 하는 일마다 보여 줄 틀이 다르다. 세 번째 값은 그 묶음이 보이는 일이고, 비어 있으면 늘 보인다 */
+const KIND={d:'디자인',p:'기획',w:'글쓰기'},GRP=[
+['가볍게 시작',['빈 맵','뜻밖의 주제'],''],
+['디자인',['브랜드','제품 디자인','화면 UX','실내 디자인','건축 디자인','포스터·편집','패키지','캐릭터','전시·팝업','무드보드','이름 짓기'],'d'],
+['기획',['서비스 기획','문제 정의','행사·캠페인','기획서 뼈대','콘텐츠 기획','영상 기획','경쟁 서비스 비교','사용자 인터뷰','우선순위 정하기','출시 준비'],'p'],
+['글쓰기',['이야기 구조','등장인물','세계관','에세이 글감','시 쓰기','그림책','웹소설·웹툰','대본·시나리오','여행 글','리뷰·비평'],'w'],
+['사람 이해하기',['페르소나','사용자 여정'],'dp'],
+['생각 넓히기',['SCAMPER','육하원칙','반대로 생각하기'],''],
+['정리하기',['클라이언트 미팅','포트폴리오','작업 회고'],'']];
+let kind='d';try{const k=JSON.parse(localStorage.getItem('gaji.kind'));if(Object.hasOwn(KIND,k))kind=k}catch{}
+const seg=()=>Object.entries(KIND).map(([k,v])=>`<button data-kind="${k}" aria-pressed="${k===kind}">${v}</button>`).join('');
 const SAMPLE='동네 빵집 리브랜딩\n\t떠오르는 느낌\n\t\t갓 구운 냄새\n\t\t아침 7시 햇살\n\t\t종이봉투 바스락\n\t손님\n\t\t출근길 직장인\n\t\t\t3초 안에 고르기\n\t\t주말 가족\n\t\t빵 좋아하는 할머니\n\t색\n\t\t잘 구운 크러스트\n\t\t버터\n\t\t오븐 불빛\n\t로고 방향\n\t\t식빵 단면 실루엣\n\t\t손글씨 간판\n\t\t굽는 시간을 알리는 시계\n\t공간\n\t\t오븐이 보이는 창\n\t\t빵 이름표 직접 쓰기\n\t포장\n\t\t창문 뚫린 봉투\n\t\t도장으로 찍는 날짜';
 
 const uid=()=>Math.random().toString(36).slice(2,10),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
@@ -698,7 +741,7 @@ mn.addEventListener('dragover',e=>{if(![...e.dataTransfer.types].includes('Files
 mn.addEventListener('dragleave',e=>{if(!mn.contains(e.relatedTarget)){mn.classList.remove('over');drop=null;render()}});
 mn.addEventListener('drop',e=>{if(!e.dataTransfer.files.length)return;e.preventDefault();mn.classList.remove('over');const d=under1(e),f=pics1(e.dataTransfer.files)[0];drop=null;render();f?attach(f,d):toast('이미지 파일만 넣을 수 있어요')});
 cv.addEventListener('dragstart',e=>e.preventDefault());
-click('tMix',()=>change(b=>{const o=b.n.t;if(b.d||!isMix(o))return;let t;do t=mix();while(t===o);b.n.t=t;if(map.title===o)map.title=t}));
+click('tMix',()=>change(b=>{const o=b.n.t;if(b.d||!isMix(o))return;let t;do t=mix(map.root.kd||'d');while(t===o);b.n.t=t;if(map.title===o)map.title=t}));
 /* ---- 메모 ---- */
 let memoId=null;
 const urls=s=>[...new Set((s||'').match(/https?:\/\/[^\s<>"']+/g)||[])].map(u=>u.replace(/[.,)\]]+$/,''));
@@ -732,7 +775,7 @@ function match(){const G=map.root.c.map(c=>{const l=all(c).filter(n=>n.t.trim()&
   G.forEach((g,i)=>G.slice(i+1).forEach(h=>g.forEach(a=>h.forEach(b=>{if(!L.some(l=>l.includes(a.id)&&l.includes(b.id)))o.push([a.id,b.id])}))));
   const f=pair&&o.length>1?o.filter(p=>!(pair.includes(p[0])&&pair.includes(p[1]))):o;return f.length?any(f).sort(()=>Math.random()-.5):null}
 const deal=()=>{if(pair){const p=match();if(p)pair=p;else if(!pair.every(id=>all().some(n=>n.id===id))){$('card').hidden=true;toast('이을 생각이 없어졌어요. 가지를 더 적어 보세요');return}const T=id=>all().find(n=>n.id===id).t.replace(/\n/g,' ');$('q').textContent=T(pair[0])+' + '+T(pair[1]);$('qI').value='';render();return}
-  if(!deck.length)deck=Q.slice().sort(()=>Math.random()-.5);$('q').textContent=deck.pop()};let deck=[];
+  const f=map.root.kd||'',mixed=a=>a.slice().sort(()=>Math.random()-.5);if(!deck.length||from!==map.id){from=map.id;deck=f?[...mixed(Q),...mixed(QK[f])]:mixed([...Q,...QK.d])}$('q').textContent=deck.pop()};let deck=[],from='';
 function setCard(on){if(on){const p=match();if(!p){toast('큰 가지 두 개에 생각을 적으면 이을 수 있어요');return}pair=p;for(const id of p){const w=n=>n.id===id||n.c.some(c=>w(c)&&(delete n.fold,true));w(map.root)}}else pair=null;
   $('qI').hidden=!pair;$('qNext').textContent=pair?'다른 조합':'다른 질문';$('qMode').textContent=pair?'질문 카드':'억지로 잇기';deal();render();if(pair){fit();$('qI').focus()}}
 click('qMode',()=>setCard(!pair));
@@ -751,7 +794,10 @@ function open(m){commit();if(m!==map){gl=null;linking=null;if(pair){pair=null;$(
 function make(root,title){commit();const m=mk(root,title);maps.push(m);open(m);touch();cv.focus()}
 function list(){own();$('list').innerHTML=real().sort((a,b)=>b.updated-a.updated).map(m=>`<li aria-current="${m===map}"><button class="open" data-o="${esc(m.id)}"><span>${esc(m.title)}</span><small>생각 ${count(m.root)}개${m.updated?', '+new Date(m.updated).toLocaleDateString('ko-KR',{month:'long',day:'numeric'}):''}</small></button><button data-d="${esc(m.id)}">삭제</button></li>`).join('')}
 click('bMaps',()=>{commit();list();show('dMaps')});
-$('tpl').innerHTML='<span id="myS" hidden>내 틀</span><div class="wrap" id="my" hidden></div>'+Object.entries(GRP).map(([g,l])=>`<span>${g}</span><div class="wrap">${l.map(k=>`<button data-t="${k}">${icon(ICO[k])}${k}</button>`).join('')}</div>`).join('');
+$('tpl').innerHTML='<span id="myS" hidden>내 틀</span><div class="wrap" id="my" hidden></div>'+GRP.map(([g,l,f])=>`<span data-for="${f}">${g}</span><div class="wrap" data-for="${f}">${l.map(k=>`<button data-t="${k}">${icon(ICO[k])}${k}</button>`).join('')}</div>`).join('');
+/* 홈과 새 맵 창의 [디자인][기획][글쓰기]를 함께 바꾼다 */
+function pickKind(k){kind=k;put('gaji.kind',k);for(const b of document.querySelectorAll('[data-kind]'))b.setAttribute('aria-pressed',b.dataset.kind===k);for(const e of document.querySelectorAll('#tpl [data-for]'))e.hidden=!!e.dataset.for&&!e.dataset.for.includes(k)}
+$('sgM').innerHTML=seg();pickKind(kind);click('sgM',e=>{const k=e.target.closest('[data-kind]')?.dataset.kind;if(k&&k!==kind){pickKind(k);rail()}});
 function own(){const l=maps.filter(m=>m.tmpl).sort((a,b)=>b.updated-a.updated);$('myS').hidden=$('my').hidden=!l.length;$('svT').hidden=$('app').hidden;$('svT').textContent='지금 맵을 틀로 저장';
   $('my').innerHTML=l.map(m=>`<span class="own"><button data-m="${esc(m.id)}">${icon(Object.hasOwn(I,m.root.ico||'')?m.root.ico:'잎')}<span>${esc(m.title)}</span></button><button data-d="${esc(m.id)}" aria-label="${esc(m.title)} 틀 삭제">×</button></span>`).join('')}
 click('svT',()=>{const base=(map.title.replace(/^(새 맵|예시): /,'').trim()||'이름 없는 틀').slice(0,70),has=t=>maps.some(m=>m.tmpl&&m.title===t);let t=base,i=2;while(has(t))t=base+' '+i++;
@@ -863,7 +909,7 @@ const soon=(p,ms)=>Promise.race([p,new Promise((_,j)=>setTimeout(j,ms,Error('lat
 function clean(v){let left=4000;const num=(q,m)=>Number.isFinite(q)?Math.max(-m,Math.min(m,Math.round(q))):0;
   const ids=new Map();const w=(n,d)=>{if(!n||typeof n!=='object'||left--<1||d>60)return null;const o=node(String(n.t??'').slice(0,500)||' ');if(typeof n.id==='string')ids.set(n.id,o.id);
     if(n.star)o.star=1;if(typeof n.memo==='string'&&n.memo.trim())o.memo=n.memo.trim().slice(0,2000);if(n.fold&&d)o.fold=1;if(Number.isInteger(n.col))o.col=((n.col%COL.length)+COL.length)%COL.length;if(d===1)o.side=n.side===-1?-1:1;
-    if(n.dx)o.dx=num(n.dx,2e4);if(n.dy)o.dy=num(n.dy,2e4);if(typeof n.ico==='string'&&Object.hasOwn(I,n.ico))o.ico=n.ico;
+    if(n.dx)o.dx=num(n.dx,2e4);if(n.dy)o.dy=num(n.dy,2e4);if(typeof n.ico==='string'&&Object.hasOwn(I,n.ico))o.ico=n.ico;if(!d&&typeof n.kd==='string'&&Object.hasOwn(KIND,n.kd))o.kd=n.kd;
     const g=n.img;if(g&&typeof g.s==='string'&&/^(\/_blob\/[\w-]+|data:image\/(webp|jpeg|png);base64,[\w+/=]+)$/.test(g.s)&&g.w>0&&g.h>0)o.img={s:g.s,w:num(g.w,5e3)||1,h:num(g.h,5e3)||1};
     if(Array.isArray(n.c))o.c=n.c.map(c=>w(c,d+1)).filter(Boolean);return o};
   const o=w(v,0);if(o&&Array.isArray(v.links)){const l=v.links.slice(0,300).filter(p=>Array.isArray(p)&&p[0]!==p[1]&&ids.has(p[0])&&ids.has(p[1])).map(p=>[ids.get(p[0]),ids.get(p[1])]);if(l.length)o.links=l}return o}
@@ -933,7 +979,10 @@ function sprout(q,root,bg,at,ms=620){
   rafs[q]=requestAnimationFrame(()=>v.isConnected&&sprout(q,root,bg,at,ms))}
 function pic(root,bg='var(--bg)',dim){const m=map;map={root};layout();const e=ext(4),h=art(bg,dim);map=m;layout();
   return`<svg viewBox="${[e.x,e.y,e.w,e.h].map(n1).join(' ')}" width="${n1(e.w)}" height="${n1(e.h)}" aria-hidden="true">${h}</svg>`}
-const SAY={'브랜드':'우리 브랜드가 사람이라면<br>어떤 모습일까?','제품 디자인':'이 물건은 누가 언제<br>어떻게 쓰게 될까?','화면 UX':'사람들은 어느 순간에<br>멈칫하게 될까?','실내 디자인':'이 방에서는 하루가<br>어떻게 흘러갈까?','건축 디자인':'이 땅에는 어떤 건물이<br>어울릴까?','SCAMPER':'익숙한 것을 비틀면<br>무엇이 새로워질까?','육하원칙':'누가, 왜, 어떻게?<br>빠뜨린 건 없을까?','빈 맵':'지금 떠오른<br>그 단어는 무엇일까?'};
+const SAY={'브랜드':'우리 브랜드가 사람이라면<br>어떤 모습일까?','제품 디자인':'이 물건은 누가 언제<br>어떻게 쓰게 될까?','화면 UX':'사람들은 어느 순간에<br>멈칫하게 될까?','실내 디자인':'이 방에서는 하루가<br>어떻게 흘러갈까?','건축 디자인':'이 땅에는 어떤 건물이<br>어울릴까?','SCAMPER':'익숙한 것을 비틀면<br>무엇이 새로워질까?','육하원칙':'누가, 왜, 어떻게?<br>빠뜨린 건 없을까?','빈 맵':'지금 떠오른<br>그 단어는 무엇일까?',
+'서비스 기획':'누구의 어떤 불편을<br>덜어 줄까?','문제 정의':'진짜 문제는<br>어디에 있을까?','행사·캠페인':'사람들은 무엇을<br>기억하며 돌아갈까?','기획서 뼈대':'왜 지금<br>이 일을 해야 할까?','페르소나':'이 사람이 진짜<br>바라는 것은 무엇일까?','사용자 여정':'처음 만난 순간부터<br>떠날 때까지 어떨까?',
+'이야기 구조':'평범한 하루를<br>깨뜨린 사건은?','등장인물':'이 사람이 끝까지<br>숨기는 것은 무엇일까?','세계관':'지금과 딱 하나<br>다른 세계가 있다면?','에세이 글감':'요즘 자꾸<br>떠오르는 장면은?','콘텐츠 기획':'저장해 두고 싶은<br>이야기는 무엇일까?','사용자 인터뷰':'무엇을 물어야<br>속마음이 나올까?','시 쓰기':'이 순간은<br>무엇을 닮았을까?','그림책':'책장을 넘기면<br>무엇이 나타날까?','뜻밖의 주제':'엉뚱한 두 낱말이<br>만나면 어떤 이야기가 될까?'};
+const RAIL={d:['브랜드','제품 디자인','화면 UX','실내 디자인','건축 디자인','SCAMPER','육하원칙','빈 맵'],p:['서비스 기획','문제 정의','행사·캠페인','기획서 뼈대','콘텐츠 기획','사용자 인터뷰','페르소나','사용자 여정','육하원칙','빈 맵'],w:['이야기 구조','등장인물','세계관','에세이 글감','시 쓰기','그림책','뜻밖의 주제','육하원칙','빈 맵']};
 const grown={};
 const slim=matchMedia('(max-width:640px)');mid=matchMedia('(max-width:960px)');for(const m of[slim,mid])m.addEventListener('change',()=>pics());
 function pics(){
@@ -958,16 +1007,42 @@ function pics(){
   const U=M('동네 서점\n\t공간\n\t\t낮은 책장\n\t\t계단 의자\n\t경험\n\t\t밤 낭독회\n\t\t책 처방\n\t소품\n\t\t손글씨 책갈피',[1,1,1],r=>{for(const n of[r.c[0].c[1],r.c[1].c[0],r.c[2].c[0]])n.star=1}),V=M('동네 서점\n\t계단 의자\n\t밤 낭독회\n\t손글씨 책갈피',[1,1,1]);
   const[u,v]=$('mv5').querySelectorAll('div');u.innerHTML=pic(U,P);v.innerHTML=pic(V,P);
 }
-$('rail').innerHTML=Object.keys(SAY).map((k,i)=>`<article class="rv" style="--i:${i%4}">${icon(ICO[k])}<span>${k}</span><h3>${SAY[k]}</h3><button class="pill" data-tpl="${k}">이 틀로 시작</button></article>`).join('');
+/* 틀 카드: 천천히 왼쪽으로 끝없이 흐르고, 가운데 온 카드(마우스를 올리면 그 카드)가 떠오르며 색이 찬다.
+   같은 묶음을 세 번 이어 붙이고 가운데 묶음 안에서만 위치를 돌려, 끝이 보이지 않게 한다 */
+const belt={n:0,step:0,p:0,to:null,hov:null,key:false,down:null,rest:0,on:-1,seen:false,id:0,t:0};
+function rail(){const l=RAIL[kind],B=belt;B.n=l.length;$('track').innerHTML=[0,1,2].map(c=>l.map((k,i)=>`<div class="tc" data-i="${i+c*l.length}"${c===1?'':' aria-hidden="true"'}><button${c===1?'':' tabindex="-1"'} aria-label="${k}, 이 틀로 시작">${icon(ICO[k])}<em>이 틀로 시작</em><small>${k}</small><strong>${SAY[k]}</strong></button></div>`).join('')).join('');
+  B.to=B.hov=B.down=null;B.key=false;B.on=-1;B.rest=performance.now()+1600;size();B.p=B.n*B.step;place()}
+function size(){const B=belt,c=$('track').children,o=B.step;if(c.length<2)return;B.step=c[1].offsetLeft-c[0].offsetLeft;B.w=c[0].offsetWidth;if(o){B.p*=B.step/o;if(B.to!==null)B.to*=B.step/o}}
+function place(){const B=belt,L=B.n*B.step;if(!L)return;const d=B.p>=2*L?-L:B.p<L?L:0;B.p+=d;if(B.to!==null)B.to+=d;if(B.down)B.down.p+=d;
+  $('track').style.transform=`translate3d(${(-B.p-B.w/2).toFixed(2)}px,0,0)`;const on=(B.hov??Math.round((B.to??B.p)/B.step))%B.n;if(on!==B.on){B.on=on;for(const e of $('track').children)e.classList.toggle('now',e.dataset.i%B.n===on)}}
+function roll(t){const B=belt,dt=Math.min(.05,(t-B.t)/1000);B.t=t;B.id=0;if(!B.seen)return;
+  if(B.to!==null){B.p+=(B.to-B.p)*(calm.matches?1:1-Math.exp(-dt*7));if(Math.abs(B.to-B.p)<.3){B.p=B.to;B.to=null}}else if(!B.down&&B.hov===null&&!B.key&&t>B.rest&&!calm.matches)B.p+=26*dt;
+  place();B.id=requestAnimationFrame(roll)}
+const aim=i=>{belt.to=i*belt.step;belt.rest=performance.now()+3500},slide=d=>{belt.hov=null;aim(Math.round((belt.to??belt.p)/belt.step)+d)};
+{const R=$('rail'),B=belt,at=e=>e.target.closest('.tc');let drag=false;
+  R.addEventListener('pointerover',e=>{if(e.pointerType==='mouse'&&!B.down){const c=at(e);B.hov=c?+c.dataset.i:null}});
+  R.addEventListener('pointerleave',()=>{B.hov=null});
+  R.addEventListener('pointerdown',e=>{drag=false;if(e.button)return;B.down={x:e.clientX,p:B.p,l:e.clientX,t:e.timeStamp,v:0}});
+  R.addEventListener('pointermove',e=>{const d=B.down;if(!d)return;if(!drag){if(Math.abs(e.clientX-d.x)<7)return;drag=true;B.to=B.hov=null;d.x=e.clientX;d.p=B.p;try{R.setPointerCapture(e.pointerId)}catch{}R.classList.add('grab')}
+    const g=Math.max(1,e.timeStamp-d.t);d.v=d.v*.6+(d.l-e.clientX)/g*.4;d.l=e.clientX;d.t=e.timeStamp;B.p=d.p+d.x-e.clientX;place()});
+  const up=()=>{const d=B.down;B.down=null;R.classList.remove('grab');if(d&&drag)aim(Math.round((B.p+d.v*220)/B.step))};
+  R.addEventListener('pointerup',up);R.addEventListener('pointercancel',up);R.addEventListener('lostpointercapture',up);R.addEventListener('dragstart',e=>e.preventDefault());
+  /* 떠오른 카드를 누르면 시작하고, 옆 카드를 누르면 먼저 가운데로 데려온다 */
+  R.addEventListener('click',e=>{const c=at(e);e.stopPropagation();if(!c||drag){drag=false;return}const i=+c.dataset.i;if(i%B.n===B.on)fresh(RAIL[kind][i%B.n]);else aim(i)});
+  R.addEventListener('focusin',e=>{if(!e.target.matches(':focus-visible'))return;B.key=true;B.hov=null;aim(+at(e).dataset.i)});R.addEventListener('focusout',()=>{B.key=false});
+  R.addEventListener('scroll',()=>{R.scrollLeft=0});
+  R.addEventListener('keydown',e=>{const d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(!d)return;e.preventDefault();const i=B.n+((+at(e).dataset.i+d)%B.n+B.n)%B.n;R.querySelector(`[data-i="${i}"] button`).focus({preventScroll:true});B.key=true;B.hov=null;aim(i)});
+  new ResizeObserver(()=>{size();place()}).observe(R);
+  new IntersectionObserver(l=>{B.seen=l.at(-1).isIntersecting;if(B.seen&&!B.id){B.t=performance.now();B.id=requestAnimationFrame(roll)}},{root:$('home')}).observe(R)}
+$('sgH').innerHTML=seg();
 $('pk').innerHTML=[['아침 7시 햇살','떠오르는 느낌'],['굽는 시간을 알리는 시계','로고 방향'],['창문 뚫린 봉투','포장']].map(p=>`<div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${star(12,12.5,11)}" fill="${GOLD}"/></svg><span>${p[0]}<small>${p[1]}</small></span></div>`).join('');
 $('pk2').innerHTML=[['M10 14a4.500 4.500 0 0 0 6.400 0l3-3a4.500 4.500 0 0 0-6.400-6.400L11.500 6M14 10a4.500 4.500 0 0 0-6.400 0l-3 3a4.500 4.500 0 0 0 6.400 6.400l1.500-1.400','링크 보내기','받은 사람에게 맵이 바로 보여요'],['M8 7l-5 5 5 5M16 7l5 5-5 5M13.500 4.500l-3 15','코드 붙여넣기','다른 기기에서도 이어서 고쳐요']].map(p=>`<div><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="${p[0]}"/></svg><span>${p[1]}<small>${p[2]}</small></span></div>`).join('');
 const fresh=k=>{go();if(k==='뜻밖의 주제'){make(tpl(k));return}make(tpl(k),k==='빈 맵'?'새 맵':'새 맵: '+k);begin(sel)};
-$('home').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+$('home').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;if(d.kind){if(d.kind!==kind){pickKind(d.kind);rail()}return}
   if('go'in d){go();cv.focus()}else if('new'in d)fresh('빈 맵');else if(d.tpl)fresh(d.tpl);
   else if(d.to){const y=d.to==='home'?0:$(d.to).querySelector('h2').getBoundingClientRect().top+$('home').scrollTop-150;$('home').scrollTo({top:y,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}});
 click('hMaps',()=>{inSay('');list();show('dMaps')});click('bHome',()=>go('#home'));
-const slide=d=>$('rail').scrollBy({left:d*268,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
-click('rP',()=>slide(-1));click('rN',()=>slide(1));$('rail').addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();slide(e.key==='ArrowRight'?1:-1)}});
+click('rP',()=>slide(-1));click('rN',()=>slide(1));
 
 /* 매끈한 그라데이션: 세로로 흐르는 색 띠. 아주 약한 노이즈는 색 계단이 보이지 않게 하는 용도 */
 const FS=`precision highp float;uniform vec2 R;uniform float T,D,S;
@@ -1007,7 +1082,7 @@ const io=new IntersectionObserver(l=>l.forEach(e=>{if(e.isIntersecting)e.target.
 $('home').addEventListener('scroll',()=>document.querySelector('nav').classList.toggle('up',$('home').scrollTop>16),{passive:true});
 /* 큰 제목은 글자마다 나누되, 화면 읽기에는 한 문장으로 들리게 한다 */
 document.querySelectorAll('h2.rv').forEach(h=>{let n=0;const say=h.innerHTML.replace(/<br>/g,' ');h.setAttribute('aria-label',say);h.innerHTML='<span aria-hidden="true">'+h.innerHTML.split('<br>').map(l=>l.split(' ').map(w=>'<b>'+[...w].map(c=>`<i style="--n:${n++}">${c}</i>`).join('')+'</b>').join(' ')).join('<br>')+'</span>';h.classList.add('sp')});
-document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+rail();document.querySelectorAll('.rv').forEach(e=>io.observe(e));
 /* 충분히 보이면 움직이고, 화면에서 완전히 벗어나면 처음으로 돌려 두었다가 다시 볼 때 또 움직인다 */
 const replay=(e,th,go,back)=>new IntersectionObserver(l=>{const x=l.at(-1),c=e.classList;if(!x.isIntersecting){if(c.contains('ran')){c.remove('ran');back?.()}}else if(x.intersectionRatio>=th-.01&&!c.contains('ran')){c.add('ran');go?.()}},{root:$('home'),threshold:[0,th]}).observe(e);
 const q1=q=>document.querySelector(q),grow=(k,q)=>[()=>{plays[q]=performance.now();grown[k]()},()=>{delete plays[q];grown[k]()}];
