@@ -42,7 +42,7 @@ h1,h2,h3,p{margin:0}h3{letter-spacing:-.02em;font-weight:600}p{text-wrap:pretty}
 .logo svg{display:block;height:20px;width:auto}
 
 /* 소개 홈 */
-#home{height:100%;overflow:auto}
+#home{height:100%;overflow:auto;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 .in{max-width:1200px;margin:auto;padding-inline:max(16px,3vw)}
 nav{position:sticky;top:0;z-index:5;transition:background .3s}nav.up{background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(14px)}
 nav .in{display:flex;align-items:center;gap:4px;height:64px}
@@ -1072,6 +1072,8 @@ $('bkF').addEventListener('change',async e=>{const f=e.target.files[0];e.target.
 function route(){const m=location.hash==='#map',was=!$('app').hidden;if(!m)commit();$('app').hidden=!m;$('home').hidden=m;if(m&&!was){render();fit()}const s=location.hash.match(/^#s-([a-z0-9]{8,40})$/);if(s)recv(s[1]);if(/^#m-[01]/.test(location.hash))recvWeb(location.hash)}
 function go(h='#map'){if(location.hash!==h)location.hash=h;route()}
 addEventListener('hashchange',route);
+/* 소개 홈의 글과 그림은 복사하거나 끌어갈 수 없게 한다. 맵 화면과 창 안의 복사는 그대로 된다 */
+for(const t of['copy','cut','dragstart'])$('home').addEventListener(t,e=>e.preventDefault());
 const art=(bg,dim)=>scene('var(--ink)',bg,dim).map(s=>{const t=s.id?s.o.map(el).join('')+tapMemo(idx[s.id]):el(s),k=s.id?idx[s.id].k??1:1;return s.far?`<g class="far">${t}</g>`:k<1?`<g opacity="${k.toFixed(2)}">${t}</g>`:t}).join('');
 /* 소개 그림의 가지를 부모 칸에서 하나씩 자라나게 그린다. at은 칸마다 기다릴 시간 */
 const plays={},rafs={};
