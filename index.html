@@ -3,8 +3,19 @@
 <head>
 <meta charset="utf-8">
 <title>움틈 마인드맵</title>
-<meta name="claude:search" content="디자이너, 기획자, 작가의 아이디어 발상을 위한 마인드맵 사이트. 디자인, 기획, 글쓰기별 시작 틀과 질문 카드가 있다. 소개 홈에서 시작 틀을 고르면 편집 화면이 열리고, 가지를 뻗고 끌어 옮기고 색과 별표를 붙이고 질문 카드로 발상을 넓힌다. 이미지와 픽토그램도 붙이고 이미지는 크게 볼 수 있다. 맵을 링크나 코드로 공유해 다른 사람이나 다른 기기에서 열고, PNG, SVG, 텍스트로 내보낸다. 발표 모드, 집중 모드, 5분 발산 타이머, 찾기, 생각 사이 점선 연결, 이미지에서 색 뽑기, 고른 생각으로 새 맵 만들기도 있다. 넓은 여백, 굵은 고딕 제목, 초록, 민트, 연두, 연노랑이 매끈하게 흐르는 밝은 그라데이션, 옅은 그림자의 카드. Mind map, brainstorming tool, similar to XMind or MindMeister.">
+<meta name="claude:search" content="디자이너, 기획자, 작가의 아이디어 발상을 위한 마인드맵 사이트. 디자인, 기획, 글쓰기별 시작 틀과 질문 카드가 있다. 소개 홈에서 시작 틀을 고르면 편집 화면이 열리고, 가지를 뻗고 끌어 옮기고 색과 별표를 붙이고 질문 카드로 발상을 넓힌다. 이미지와 픽토그램도 붙이고 이미지는 크게 볼 수 있다. 맵을 링크나 코드로 공유해 다른 사람이나 다른 기기에서 열고, PNG, SVG, 텍스트로 내보낸다. 발표 모드, 집중 모드, 5분 발산 타이머, 찾기, 글 뼈대(초안)로 바꾸기, 전체 백업, 생각 사이 점선 연결, 이미지에서 색 뽑기, 고른 생각으로 새 맵 만들기도 있다. 넓은 여백, 굵은 고딕 제목, 초록, 민트, 연두, 연노랑이 매끈하게 흐르는 밝은 그라데이션, 옅은 그림자의 카드. Mind map, brainstorming tool, similar to XMind or MindMeister.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="디자이너, 기획자, 작가를 위한 마인드맵. 떠오르는 대로 가지를 뻗고, 옮기고, 골라 보세요.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="움틈">
+<meta property="og:title" content="움틈, 머릿속 아이디어를 가지로 펼쳐 보세요">
+<meta property="og:description" content="디자이너, 기획자, 작가를 위한 마인드맵. 떠오르는 대로 가지를 뻗고, 옮기고, 골라 보세요.">
+<meta property="og:url" content="https://yeonigo.github.io/umteum/">
+<meta property="og:image" content="https://yeonigo.github.io/umteum/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%239bffb7'/><g transform='translate(-109.300 -72) scale(.2100 .2250)' fill='none' stroke='%2316211d' stroke-width='16' stroke-linecap='round' stroke-linejoin='round'><path d='M675 459V436C675 412 655 396 632 396C620 396 614 402 614 410C614 426 632 438 655 438H695C718 438 736 426 736 410C736 402 730 396 718 396C695 396 675 412 675 436M657 475C648 465 636 461 624 461H606C580 461 562 476 562 496C562 516 580 531 606 531H614C630 531 642 527 654 516L694 479C706 467 718 461 734 461H746C770 461 787 476 787 496C787 517 770 532 746 532H730C717 532 706 530 697 524'/></g></svg>">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 :root{color-scheme:light dark;--deep:#8de88d;--mint:#9bffb7;--sun:#fffd9b;--bg:light-dark(#ffffff,#16211d);--ink:light-dark(#16211d,#ffffff);--soft:color-mix(in srgb,var(--ink) 64%,var(--bg));--line:color-mix(in srgb,var(--ink) 10%,var(--bg));--gray:color-mix(in srgb,var(--ink) 4%,var(--bg));--panel:light-dark(#ffffff,color-mix(in srgb,#ffffff 8%,#16211d));--pt:#8de88d;--ptink:#16211d;--ptt:light-dark(#2f7a3c,#9bffb7);--tint:color-mix(in srgb,var(--mint) 26%,var(--bg));--glass:color-mix(in srgb,var(--panel) 52%,transparent);--glass2:color-mix(in srgb,var(--panel) 80%,transparent);--blur:blur(18px) saturate(1.7);--edge:inset 0 0 0 1px light-dark(#ffffffb3,#ffffff1f),inset 0 1px 0 light-dark(#fff,#ffffff2e);--sh:0 6px 30px light-dark(#16211d14,#0006);--card:0 10px 44px light-dark(#16211d0f,#0004)}
@@ -98,7 +109,8 @@ summary::after{content:"+";font-size:26px;font-weight:300;color:var(--soft)}deta
 .mo h3{font-size:clamp(21px,2vw,25px);line-height:1.38;margin-bottom:10px}.mo article>p{color:var(--soft);font-size:15px;max-width:34em}
 .pv{margin:auto -32px 0;height:272px;padding:24px;display:flex;align-items:center;justify-content:center;gap:20px;position:relative}
 .pv>svg:not(.i),.pv>div>svg{display:block;width:100%;height:auto;max-height:100%}
-#mv2{flex-direction:column;gap:14px}#mv2>svg{flex:1;min-height:0}
+#mv2{align-items:flex-end;padding-bottom:0}.pg{width:min(250px,100%);height:100%;background:light-dark(#fff,#24312c);border-radius:8px 8px 0 0;box-shadow:0 10px 34px light-dark(#16211d17,#0006);padding:24px 26px 0;overflow:hidden}.pg>*{display:block;font-style:normal;transition:opacity .6s,transform .7s cubic-bezier(.2,.8,.2,1)}.pg b{font-size:18px;font-weight:700;letter-spacing:-.02em}.pg strong{font-size:14px;font-weight:600;margin:15px 0 5px;color:var(--ptt)}.pg i{font-size:14px;color:var(--soft);line-height:1.75}.pg i::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:#62cc6a;margin-right:9px;vertical-align:3px}
+.pg>:nth-child(1){transition-delay:110ms}.pg>:nth-child(2){transition-delay:220ms}.pg>:nth-child(3){transition-delay:330ms}.pg>:nth-child(4){transition-delay:440ms}.pg>:nth-child(5){transition-delay:550ms}.pg>:nth-child(6){transition-delay:660ms}.pv:not(.ran) .pg>*{opacity:0;transform:translateY(10px);transition:none}@media(prefers-reduced-motion:reduce){.pv .pg>*{opacity:1!important;transform:none!important}}
 .fq{align-self:stretch;margin:0 8px;display:flex;justify-content:space-between;align-items:center;background:var(--panel);box-shadow:var(--card);border-radius:7px;padding:9px 16px;font-size:15px;font-weight:500}.fq small{color:var(--soft);font-size:13px;font-weight:400}
 #mv5>div{flex:1.35}#mv5>div:last-child{flex:1}#mv5>.i{color:var(--soft)}
 .ring{position:relative;width:188px;height:188px;display:grid;place-content:center;text-align:center}.pv .ring svg{position:absolute;inset:0;height:100%;fill:none;stroke-width:6;stroke-linecap:round}
@@ -255,7 +267,29 @@ li[aria-current=true]{background:var(--tint)}
 #txt{width:100%;height:200px;border:1px solid var(--line);border-radius:7px;background:var(--gray);padding:16px;resize:vertical;tab-size:2}
 dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px;margin:0;font-size:15px}dt{font-weight:700}dd{margin:0;color:var(--soft)}
 @media(max-width:760px){#app .logo span{display:none}#app>header{padding:6px 10px}}
-@media(max-width:560px){#app .logo{padding:0}#name{flex:1 1 40%}#tools button{min-width:35px}#dock{padding:0 10px}#ask{order:-1;margin:0 4px 0 0}#toast{top:312px}}
+@media(max-width:560px){#app .logo{padding:0}#name{flex:1 1 40%}#dock{padding:0 10px}#ask{order:-1;margin:0 4px 0 0}}
+/* 더 보기, 처음 안내, 글 뼈대, 자라는 새싹 */
+#bMore,#tMore{display:none}#bMore svg,#tMore svg{stroke-width:2.8}
+#dMore{padding:14px}#mr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}#mr button{flex-direction:column;gap:9px;padding:18px 4px 15px;border-radius:10px;font-size:14px}#mr svg{width:24px;height:24px;stroke-width:1.6}#mrS{margin:8px 0 4px;text-align:center;font-size:13px}#mrS:empty{display:none}
+#tip{position:absolute;z-index:1;left:50%;top:14px;transform:translateX(-50%);display:flex;align-items:center;border-radius:99px;padding:0 4px 0 20px;min-height:44px;font-size:15px;white-space:nowrap;background:var(--glass);box-shadow:var(--edge),var(--sh);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);animation:tip .5s cubic-bezier(.2,.8,.2,1)}
+#tip b{font-weight:600;background:var(--tint);color:var(--ptt);border-radius:99px;padding:3px 11px;margin:0 2px}#tip button{min-width:40px;min-height:40px;padding:0;margin-left:4px;color:var(--soft)}#tip svg{width:16px;height:16px}#tip.end{padding-right:20px}#tip.end button{display:none}
+@keyframes tip{from{opacity:0;transform:translate(-50%,-8px)}}
+@media(max-width:1180px){#tip{top:70px}}#find:not([hidden])~#tip,#timer:not([hidden])~#tip{display:none}
+#dDraft{width:min(720px,calc(100% - 32px));max-height:94%;padding:32px}#dDraft[open]{display:flex;flex-direction:column}#dfK{margin-bottom:14px}#dDraft .wrap{margin-top:16px}#dDraft>p{margin-bottom:0}
+#df{flex:1;min-height:120px;overflow:auto;background:var(--panel);border-radius:10px;padding:clamp(24px,5vw,44px);box-shadow:inset 0 0 0 1px var(--line);overflow-wrap:anywhere}
+#df h1{font-size:28px;line-height:1.35;letter-spacing:-.03em;font-weight:700}#df h2{display:block;font-size:20px;line-height:1.4;font-weight:600;margin:34px 0 8px}#df h3{font-size:16px;margin:20px 0 6px}#df p{color:var(--ink);font-size:16px;margin:8px 0}
+#df ul{display:block;list-style:disc;padding-left:22px;margin:4px 0}#df li{display:list-item;border-radius:0;padding:2px 0}#df li::marker{color:#62cc6a}#df small{color:var(--soft);font-size:14px}
+#bHome .mk{overflow:visible}#bHome .lf{fill:#8de88d;stroke:none;opacity:0;transition:opacity .8s}#bHome .up,#bHome .fl{transform:scale(0);transform-origin:675px 412px;transition:transform .9s cubic-bezier(.2,1.5,.4,1)}#bHome .fl{transform-origin:675px 352px}
+#bHome[data-g="1"] .lf,#bHome[data-g="2"] .lf,#bHome[data-g="3"] .lf{opacity:.75}#bHome[data-g="2"] .up,#bHome[data-g="3"] .up,#bHome[data-g="3"] .fl{transform:none}
+@media(prefers-reduced-motion:reduce){#tip{animation:none}#bHome :is(.lf,.up,.fl){transition:none}}
+@media(max-width:640px){
+#app>header{flex-wrap:nowrap;gap:2px;padding:6px 8px 6px 14px}#app .logo{padding:0;min-width:40px}#app .logo span,#bMaps span,#stat,#bRedo,#bStars,#bOut,#bHelp{display:none}#bMaps{padding:0;flex:none}#name{flex:1 1 0;padding:0 6px;text-overflow:ellipsis}#app>header .row{flex:none}#bShare{margin:0 2px;padding:0 16px}#bMore{display:inline-flex}
+#tools button:not([aria-pressed=true]),#tools #uFind,#tools #uTime,#zOut,#zIn{display:none}#tools:not(:has(#uFocus[aria-pressed=true])){display:none}#tools span{display:inline}#tools button{padding:0 12px 0 10px}
+#zoom{right:12px;top:10px;padding:4px}#tools{left:12px;top:10px;padding:4px}#find,#timer,#find~#timer,#find:not([hidden])~#timer{top:62px}#timer{white-space:nowrap}
+#tip{left:12px;top:10px;transform:none;padding-left:16px;font-size:14px;max-width:calc(100% - 96px)}@keyframes tip{from{opacity:0}}#tools:has(#uFocus[aria-pressed=true])~#tip{top:62px}
+#bar:not(.all) button{display:none}#bar:not(.all):not(.ln) :is(#ask,#tKid,#tEdit,#tStar,#tMore),#bar:not(.all):not(.ln) #tMix:not([hidden]){display:inline-flex}#bar.ln:not(.all) #tLink{display:inline-flex}
+#bar button{padding:0 11px}#bar #ask{padding:0 15px}#tMore{display:inline-flex;min-width:42px}#bar.all{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;width:min(400px,100%)}#bar.all #ask{display:none}#bar.all button{padding:0 4px}#bar.all #tMore{grid-column:1/-1;min-height:36px}#bar:not(.all) .dn,#bar.all #tMore svg:not(.dn){display:none}#tMore .dn{stroke-width:1.7}#tStar.on{background:var(--tint);color:var(--ptt)}
+#toast{top:124px}#dDraft{padding:24px 20px}#df h1{font-size:24px}}
 </style>
 </head>
 <body>
@@ -270,7 +304,7 @@ dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px;margin:0;
 </div></section>
 <section class="feat in" id="feat">
   <h2 class="rv">생각이 끊기지 않게<br>손은 가볍게</h2>
-  <div class="r rv"><span>가지 뻗기</span><div><h3>키보드 두 개로<br>계속 뻗어 나가요</h3><p>Tab을 누르면 아래로, Enter를 누르면 옆으로 가지가 생겨요. 자리는 알아서 잡히고, 마음에 안 들면 끌어서 옮기면 돼요. 새 가지는 부모에서 자라나고, 옮긴 가지는 제자리로 부드럽게 미끄러져요.</p><details><summary>가지를 옮기는 방법</summary><p>빈 곳에 놓으면 그 자리에, 다른 가지 위에 놓으면 그 아래로 들어가요. 흐트러진 자리는 내보내기 메뉴에서 자동으로 정리할 수 있어요.</p></details></div><div class="pic" id="pic1"></div></div>
+  <div class="r rv"><span>가지 뻗기</span><div><h3>키보드 두 개로<br>계속 뻗어 나가요</h3><p>Tab을 누르면 아래로, Enter를 누르면 옆으로 가지가 생겨요. 자리는 알아서 잡히고, 마음에 안 들면 끌어서 옮기면 돼요. 새 가지는 부모에서 자라나고, 옮긴 가지는 제자리로 부드럽게 미끄러져요.</p><details><summary>가지를 옮기는 방법</summary><p>빈 곳에 놓으면 그 자리에, 다른 가지 위에 놓으면 그 아래로 들어가요. 흐트러진 자리는 아래쪽 자리 정리를 누르면 한 번에 가지런해져요.</p></details></div><div class="pic" id="pic1"></div></div>
   <div class="r rv"><span>질문 카드</span><div><h3>막힐 때는<br>질문을 뽑아 보세요</h3><p>뻔한 답에서 벗어나게 해 줄 질문 48개를 준비했어요. 기획이나 글쓰기 틀로 시작하면 그 일에 맞는 질문이 먼저 나와요. 마음에 드는 질문은 가지로 달아 바로 답을 이어 적을 수 있어요.</p><details><summary>질문 카드 쓰는 방법</summary><p>가지를 하나 고르고 아래쪽 질문 카드를 누르세요. 고른 가지에 대한 질문이 나와요.</p></details></div><div class="pic"><div class="qs"><p></p><p></p><p>정반대로 하면 어떻게 될까?</p></div></div></div>
   <div class="r rv"><span>고른 생각</span><div><h3>실컷 펼친 다음<br>좋은 것만 모아요</h3><p>눈에 띄는 가지에 별표를 달아 두세요. 어느 갈래에서 나온 생각인지까지 한 목록으로 볼 수 있어요.</p><details><summary>색 견본 붙이기</summary><p>가지에 #FFD978처럼 색상 코드를 적으면 바로 옆에 그 색이 보여요.</p></details></div><div class="pic"><div class="pk" id="pk"></div></div></div>
   <div class="r rv"><span>이미지와 픽토그램</span><div><h3>글로 안 되는 느낌은<br>그림으로 붙여요</h3><p>참고 이미지를 가지에 바로 붙여 무드보드처럼 펼쳐 보세요. 주제에는 픽토그램을 달아 한눈에 알아볼 수 있게 해요.</p><details><summary>이미지를 넣는 방법</summary><p>가지를 고르고 이미지 버튼을 누르거나, 파일을 가지 위로 끌어다 놓거나, 복사한 이미지를 붙여넣으세요.</p></details></div><div class="pic" id="pic4"></div></div>
@@ -282,7 +316,7 @@ dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px;margin:0;
   <article class="rv wide" style="--i:0"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4.500h18v11.500H3zM12 16v4M8.500 20.500h7M10.500 7.800v5l4-2.500z"/></svg>발표</span><h3>맵이 그대로 발표 자료가 돼요</h3><p>표지부터 가지 하나하나, 전체 맵까지 차례로 보여 줘요. 가지에 적어 둔 메모는 설명글로 함께 나와요.</p><div class="pv" aria-hidden="true"><div class="deck"><p>동네 빵집 리브랜딩</p><b>손님</b><div><i>출근길 직장인</i><i>주말 가족</i><i>빵 좋아하는 할머니</i></div></div></div></article>
   <article class="rv" style="--i:1"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6a7.500 7.500 0 1 0 0 15 7.500 7.500 0 0 0 0-15zM12 10v3.500l2.500 1.500M9.500 2.500h5"/></svg>5분 발산</span><h3>딱 5분,<br>떠오르는 대로</h3><p>시간이 끝나면 몇 개를 펼쳤는지 세어 주고, 바로 별표를 달 수 있어요.</p><div class="pv" aria-hidden="true"><div class="ring"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="53"/><circle cx="60" cy="60" r="53" pathLength="100" stroke-dasharray="68 100" transform="rotate(-90 60 60)"/></svg><b>3:24</b><small>생각 18개</small></div></div></article>
   <article class="rv" style="--i:0"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V6a2 2 0 0 1 2-2h3M15 4h3a2 2 0 0 1 2 2v3M20 15v3a2 2 0 0 1-2 2h-3M9 20H6a2 2 0 0 1-2-2v-3M12 9.500a2.500 2.500 0 1 0 0 5 2.500 2.500 0 0 0 0-5z"/></svg>집중</span><h3>지금 볼 가지만<br>또렷하게</h3><p>고른 가지를 빼고 나머지는 흐려져서, 큰 맵에서도 한 갈래에 몰입할 수 있어요.</p><div class="pv" id="mv1" aria-hidden="true"></div></article>
-  <article class="rv" style="--i:1"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.500 4a6.500 6.500 0 1 0 0 13 6.500 6.500 0 0 0 0-13zM15.500 15.500L20.500 20.500"/></svg>찾기</span><h3>흩어진 생각도<br>낱말 하나로</h3><p>찾는 낱말이 든 생각만 남아요. 접어 둔 가지 속까지 찾아 줘요.</p><div class="pv" id="mv2" aria-hidden="true"><div class="fq"><span>햇살</span><small>1 / 2</small></div></div></article>
+  <article class="rv" style="--i:1"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8.500L19 7.500V21H6zM9.500 11h6M9.500 14.500h6M9.500 18h3.500"/></svg>글 뼈대</span><h3>펼친 생각이<br>글의 뼈대로</h3><p>큰 가지는 소제목, 작은 가지는 내용이 돼요. 기획서나 글의 초안으로 이어 써 보세요.</p><div class="pv" id="mv2" aria-hidden="true"><div class="pg"><b>비 오는 날의 서점</b><strong>첫 장면</strong><i>젖은 우산이 가득한 입구</i><i>종이 냄새</i><strong>등장인물</strong><i>매일 오는 손님</i></div></div></article>
   <article class="rv" style="--i:2"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5a2.500 2.500 0 1 0 0 5 2.500 2.500 0 0 0 0-5zM17 14a2.500 2.500 0 1 0 0 5 2.500 2.500 0 0 0 0-5zM9.500 9l.4.4M11.700 11.200l.6.6M14.100 13.600l.5.500"/></svg>잇기</span><h3>멀리 있는 생각을<br>점선으로</h3><p>서로 다른 갈래에서 닮은 점을 찾았다면 이어 보세요. 새 아이디어는 그 사이에서 나와요.</p><div class="pv" id="mv3" aria-hidden="true"></div></article>
   <article class="rv" style="--i:0"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.500c3.600 4.200 5.800 7.200 5.800 10.200a5.800 5.800 0 0 1-11.600 0c0-3 2.200-6 5.800-10.200zM9.300 14.200a2.800 2.800 0 0 0 2.500 2.700"/></svg>색 뽑기</span><h3>사진 한 장에서<br>다섯 가지 색</h3><p>붙여 둔 이미지에서 많이 쓰인 색을 골라 색상 코드와 함께 가지로 달아 줘요.</p><div class="pv" id="mv4" aria-hidden="true"></div></article>
   <article class="rv wide" style="--i:1"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v9H4zM14 4h6v5h-6zM14 12h6v8h-6zM4 16h7v4H4z"/></svg>무드보드</span><h3>이미지와 색만 한 화면에 모아 봐요</h3><p>맵 곳곳에 붙여 둔 이미지와 색이 저절로 모여요. 색을 누르면 색상 코드가 복사돼요.</p><div class="pv" id="mv6" aria-hidden="true"><div class="tiles">
@@ -312,8 +346,8 @@ dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px;margin:0;
 </div>
 <div id="app" hidden>
 <header>
-  <button class="logo" id="bHome" aria-label="움틈 홈으로"><svg class="mk" viewBox="555 386 238 152" fill="none" stroke="currentColor" stroke-width="8.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M675 459V436C675 412 655 396 632 396C620 396 614 402 614 410C614 426 632 438 655 438H695C718 438 736 426 736 410C736 402 730 396 718 396C695 396 675 412 675 436M657 475C648 465 636 461 624 461H606C580 461 562 476 562 496C562 516 580 531 606 531H614C630 531 642 527 654 516L694 479C706 467 718 461 734 461H746C770 461 787 476 787 496C787 517 770 532 746 532H730C717 532 706 530 697 524"/></svg><span><svg class="wm" viewBox="844 386 278 152" fill="none" stroke="currentColor" stroke-width="8.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M911 402C943 402 960 410 960 424S943 446 911 446 862 438 862 424 879 402 911 402zM850 467H971M911 467V492M875 492H947Q960 492 960 505V516Q960 529 947 529H875Q862 529 862 516V505Q862 492 875 492zM1101 404H1020Q1007 404 1007 417V436Q1007 449 1020 449H1101M1007 426H1099M993 471H1116M1018 492H1092Q1105 492 1105 505V516Q1105 529 1092 529H1018Q1005 529 1005 516V505Q1005 492 1018 492z"/></svg></span></button>
-  <button id="bMaps"><svg class="i" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>내 맵</button>
+  <button class="logo" id="bHome" aria-label="움틈 홈으로"><svg class="mk" viewBox="555 386 238 152" fill="none" stroke="currentColor" stroke-width="8.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="lf" d="M675 438C675 412 655 396 632 396C620 396 614 402 614 410C614 426 632 438 655 438ZM675 438C675 412 695 396 718 396C730 396 736 402 736 410C736 426 718 438 695 438Z"/><g class="up"><path class="lf" d="M675 392C675 374 661 363 645 363C637 363 633 367 633 373C633 384 645 392 661 392H689C705 392 717 384 717 373C717 367 713 363 705 363C689 363 675 374 675 392Z"/><path d="M675 412V384M675 392C675 374 661 363 645 363C637 363 633 367 633 373C633 384 645 392 661 392H689C705 392 717 384 717 373C717 367 713 363 705 363C689 363 675 374 675 392"/></g><g class="fl" stroke="none" fill="#ffe45c"><circle cx="675" cy="333" r="11"/><circle cx="687.4" cy="342" r="11"/><circle cx="682.6" cy="356.5" r="11"/><circle cx="667.4" cy="356.5" r="11"/><circle cx="662.6" cy="342" r="11"/><circle cx="675" cy="346" r="7" fill="#16211d"/></g><path d="M675 459V436C675 412 655 396 632 396C620 396 614 402 614 410C614 426 632 438 655 438H695C718 438 736 426 736 410C736 402 730 396 718 396C695 396 675 412 675 436M657 475C648 465 636 461 624 461H606C580 461 562 476 562 496C562 516 580 531 606 531H614C630 531 642 527 654 516L694 479C706 467 718 461 734 461H746C770 461 787 476 787 496C787 517 770 532 746 532H730C717 532 706 530 697 524"/></svg><span><svg class="wm" viewBox="844 386 278 152" fill="none" stroke="currentColor" stroke-width="8.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M911 402C943 402 960 410 960 424S943 446 911 446 862 438 862 424 879 402 911 402zM850 467H971M911 467V492M875 492H947Q960 492 960 505V516Q960 529 947 529H875Q862 529 862 516V505Q862 492 875 492zM1101 404H1020Q1007 404 1007 417V436Q1007 449 1020 449H1101M1007 426H1099M993 471H1116M1018 492H1092Q1105 492 1105 505V516Q1105 529 1092 529H1018Q1005 529 1005 516V505Q1005 492 1018 492z"/></svg></span></button>
+  <button id="bMaps"><svg class="i" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>내 맵</span></button>
   <input id="name" aria-label="맵 이름" maxlength="80" autocomplete="off">
   <span id="stat" role="status"></span>
   <div class="row">
@@ -323,6 +357,7 @@ dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px;margin:0;
     <button id="bShare">공유</button>
     <button id="bOut">내보내기</button>
     <button id="bHelp" aria-label="사용법" title="사용법">?</button>
+    <button id="bMore" aria-label="더 보기" title="더 보기"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.500 12h.01M12 12h.01M18.500 12h.01"/></svg></button>
   </div>
 </header>
 <main>
@@ -333,6 +368,7 @@ dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px;margin:0;
   <div id="tools" role="toolbar" aria-label="도구"><button id="uShow" title="발표"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4.500h18v11.500H3zM12 16v4M8.500 20.500h7M10.500 7.800v5l4-2.500z"/></svg><span>발표</span></button><button id="uFocus" aria-pressed="false" title="집중"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V6a2 2 0 0 1 2-2h3M15 4h3a2 2 0 0 1 2 2v3M20 15v3a2 2 0 0 1-2 2h-3M9 20H6a2 2 0 0 1-2-2v-3M12 9.500a2.500 2.500 0 1 0 0 5 2.500 2.500 0 0 0 0-5z"/></svg><span>집중</span></button><button id="uTime" aria-pressed="false" title="5분 발산"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6a7.500 7.500 0 1 0 0 15 7.500 7.500 0 0 0 0-15zM12 10v3.500l2.500 1.500M9.500 2.500h5"/></svg><span>5분</span></button><button id="uFind" aria-pressed="false" title="찾기"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.500 4a6.500 6.500 0 1 0 0 13 6.500 6.500 0 0 0 0-13zM15.500 15.500L20.500 20.500"/></svg><span>찾기</span></button><button id="uMood" title="무드보드"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v9H4zM14 4h6v5h-6zM14 12h6v8h-6zM4 16h7v4H4z"/></svg><span>무드보드</span></button></div>
   <div id="find" hidden><input id="fq" aria-label="맵에서 찾을 낱말" placeholder="낱말로 찾기" autocomplete="off" spellcheck="false"><small id="fn" role="status"></small><button id="fP" aria-label="이전 결과"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg></button><button id="fN" aria-label="다음 결과"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><button id="fX" aria-label="찾기 닫기"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
   <div id="timer" hidden><b id="tmL" role="timer"></b><span id="tmN"></span><button id="tmX">그만하기</button></div>
+  <div id="tip" role="status" hidden><span id="tipT"></span><button id="tipX" aria-label="안내 닫기"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
   <div id="dock">
     <div id="card" hidden><small id="qOn"></small><p id="q"></p><input class="line" id="qI" aria-label="두 생각을 합친 답" placeholder="떠오르는 대로 적어 보세요" maxlength="300" autocomplete="off" hidden><div class="row"><button class="pill" id="qAdd">가지로 달기</button><button id="qNext">다른 질문</button><button id="qMode">억지로 잇기</button><button id="qX">닫기</button></div></div>
     <div id="memo" hidden><small id="mOn"></small><textarea class="line" id="mt" aria-label="메모" placeholder="자세한 설명이나 참고 링크를 적어 두세요" maxlength="2000" spellcheck="false"></textarea><div id="mL"></div><div class="row"><button class="pill" id="mOk">완료</button><button id="mDel">메모 지우기</button></div></div>
@@ -340,35 +376,39 @@ dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px;margin:0;
     <div id="icons" hidden></div>
     <div id="bar" role="toolbar" aria-label="가지 편집">
       <button id="tMix" hidden>다시 뽑기</button><button id="tKid">가지 추가</button><button id="tSib">옆 가지</button><button id="tEdit">글 수정</button>
-      <button id="tCol" aria-label="가지 색"><span id="dot"></span>색</button><button id="tIco">픽토그램</button><button id="tLook" hidden>크게보기</button><button id="tImg">이미지</button><button id="tPick" hidden>색 뽑기</button><button id="tStar">별표</button><button id="tMemo">메모</button><button id="tLink">잇기</button><button id="tFold">접기</button><button id="tDel">삭제</button><button id="ask">질문 카드</button>
+      <button id="tCol" aria-label="가지 색"><span id="dot"></span>색</button><button id="tIco">픽토그램</button><button id="tLook" hidden>크게보기</button><button id="tImg">이미지</button><button id="tPick" hidden>색 뽑기</button><button id="tStar">별표</button><button id="tMemo">메모</button><button id="tLink">잇기</button><button id="tFold">접기</button><button id="tidy" title="옮겨 둔 가지를 제자리로">자리 정리</button><button id="tDel">삭제</button><button id="tMore" aria-label="편집 더 보기" aria-expanded="false"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.500 12h.01M12 12h.01M18.500 12h.01"/></svg><svg class="i dn" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><button id="ask">질문 카드</button>
     </div>
   </div>
 </main>
 </div>
 <div id="toast" role="status" hidden></div>
 
+<dialog id="dMore" aria-label="더 보기"><div id="mr"><button data-go="uShow"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4.500h18v11.500H3zM12 16v4M8.500 20.500h7M10.500 7.800v5l4-2.500z"/></svg>발표</button><button data-go="uFocus"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V6a2 2 0 0 1 2-2h3M15 4h3a2 2 0 0 1 2 2v3M20 15v3a2 2 0 0 1-2 2h-3M9 20H6a2 2 0 0 1-2-2v-3M12 9.500a2.500 2.500 0 1 0 0 5 2.500 2.500 0 0 0 0-5z"/></svg>집중</button><button data-go="uTime"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6a7.500 7.500 0 1 0 0 15 7.500 7.500 0 0 0 0-15zM12 10v3.500l2.500 1.500M9.500 2.500h5"/></svg>5분 발산</button><button data-go="uFind"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.500 4a6.500 6.500 0 1 0 0 13 6.500 6.500 0 0 0 0-13zM15.500 15.500L20.500 20.500"/></svg>찾기</button><button data-go="uMood"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v9H4zM14 4h6v5h-6zM14 12h6v8h-6zM4 16h7v4H4z"/></svg>무드보드</button><button data-go="bStars"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l2.500 5.200 5.700.8-4.100 4 1 5.700-5.100-2.700-5.100 2.700 1-5.700-4.100-4 5.700-.8z"/></svg>고른 생각</button><button data-go="bOut"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3.500M7.500 8L12 3.500 16.500 8M4.500 14v6h15v-6"/></svg>내보내기</button><button data-go="bRedo"><svg class="i" viewBox="0 0 24 24"><path d="m16 5 5 5-5 5M21 10H10a6 6 0 0 0 0 12h3"/></svg>다시 실행</button><button data-go="bHelp"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM9.300 9.300a2.800 2.800 0 1 1 4 2.500c-.9.400-1.300 1-1.300 2M12 16.800h.01"/></svg>사용법</button></div><p id="mrS"></p></dialog>
 <dialog id="dMaps" aria-label="내 맵"><h2>내 맵 <button data-x>닫기</button></h2><ul id="list"></ul><div class="hdr"><h3>새 맵 시작하기</h3><button id="svT">지금 맵을 틀로 저장</button></div><div class="seg" id="sgM" role="group" aria-label="하는 일"></div><div id="tpl"></div>
-  <h3>받은 맵 열기</h3><input class="line" id="inCode" aria-label="받은 링크나 코드" placeholder="링크나 코드를 붙여넣으세요" autocomplete="off" spellcheck="false"><div class="wrap"><button class="main" id="inGo">맵 보기</button></div><p id="inMsg" role="status" hidden></p></dialog>
+  <h3>받은 맵 열기</h3><input class="line" id="inCode" aria-label="받은 링크나 코드" placeholder="링크나 코드를 붙여넣으세요" autocomplete="off" spellcheck="false"><div class="wrap"><button class="main" id="inGo">맵 보기</button></div><p id="inMsg" role="status" hidden></p>
+  <h3>전체 백업</h3><p id="bkP"></p><div class="wrap"><button id="bkS" hidden>모두 파일로 저장</button><button id="bkO">백업 파일 열기</button></div><input type="file" id="bkF" accept=".json,application/json" aria-label="백업 파일" hidden></dialog>
 <dialog id="dShare" aria-label="공유"><h2>공유 <button data-x>닫기</button></h2>
-  <section><div class="hdr"><h3>링크로 보여주기</h3><button class="main" id="shMake"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4.500 4.500 0 0 0 6.400 0l3-3a4.500 4.500 0 0 0-6.400-6.400L11.500 6M14 10a4.500 4.500 0 0 0-6.400 0l-3 3a4.500 4.500 0 0 0 6.400 6.400l1.500-1.400"/></svg>링크 만들기</button><button class="main" id="shCopy" hidden>링크 복사</button></div><p id="shInfo"></p><input class="line" id="shUrl" aria-label="공유 링크" readonly hidden>
+  <section><div class="hdr"><h3>링크로 보여주기</h3><button class="main" id="shWeb" hidden><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4.500 4.500 0 0 0 6.400 0l3-3a4.500 4.500 0 0 0-6.400-6.400L11.500 6M14 10a4.500 4.500 0 0 0-6.400 0l-3 3a4.500 4.500 0 0 0 6.400 6.400l1.500-1.400"/></svg>링크 복사</button><button class="main" id="shMake"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4.500 4.500 0 0 0 6.400 0l3-3a4.500 4.500 0 0 0-6.400-6.400L11.500 6M14 10a4.500 4.500 0 0 0-6.400 0l-3 3a4.500 4.500 0 0 0 6.400 6.400l1.500-1.400"/></svg>링크 만들기</button><button class="main" id="shCopy" hidden>링크 복사</button></div><p id="shInfo"></p><input class="line" id="shUrl" aria-label="공유 링크" readonly hidden>
     <div class="wrap" id="shMore" hidden><button id="shNew">지금 내용으로 바꾸기</button><button id="shOff">링크 끄기</button></div>
-    <p>이 사이트를 볼 수 있는 사람에게만 열려요. 다른 사람에게 보낼 때는 claude.ai의 이 페이지에서 공유 메뉴로 보기 권한을 먼저 열어 주세요.</p></section>
+    <p id="shWho">이 사이트를 볼 수 있는 사람에게만 열려요. 다른 사람에게 보낼 때는 claude.ai의 이 페이지에서 공유 메뉴로 보기 권한을 먼저 열어 주세요.</p></section>
   <section><div class="hdr"><h3>코드로 옮기기</h3><button class="main" id="shCC"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.500 4.500l-3 15"/></svg>코드 복사</button></div><textarea class="line" id="shCode" aria-label="맵 코드" readonly></textarea>
-    <p>다른 기기에서 움틈을 열고, 내 맵의 ‘받은 맵 열기’에 붙여넣으면 편집할 수 있는 맵이 돼요.<br>코드가 중간에 잘리면 다시 복사하라고 알려 줘요. 이미지가 많으면 코드가 길어지니 링크가 더 편해요.</p></section></dialog>
+    <p>다른 기기에서 움틈을 열고, 내 맵의 ‘받은 맵 열기’에 붙여넣으면 편집할 수 있는 맵이 돼요.<br>코드가 중간에 잘리면 다시 복사하라고 알려 줘요. <span id="shLong">이미지가 많으면 코드가 길어지니 링크가 더 편해요.</span></p></section></dialog>
 <dialog id="dSee" aria-label="받은 맵"><h2><span id="seT"></span><button data-x>닫기</button></h2><div id="seV" tabindex="0"></div><p id="seM" role="status" hidden></p><div class="wrap" id="seB"><button id="seO" aria-label="축소">−</button><button id="seI" aria-label="확대">+</button><button class="main" id="seAdd">내 맵에 담아 편집하기</button></div></dialog>
 <dialog id="dStars" aria-label="고른 생각"><h2>고른 생각 <button data-x>닫기</button></h2><ul id="stars"></ul><p id="noStar">발산이 끝나면 마음에 드는 가지에 별표를 달아 보세요. 여기에 모여요.</p><div class="wrap" style="margin-top:14px"><button id="cpStar">목록 복사</button><button class="main" id="mkStar">고른 생각만 새 맵으로</button></div></dialog>
 <dialog id="dTime" aria-label="발산 결과"><h2><span id="tmT"></span><button data-x>닫기</button></h2><p id="tmP"></p><ul id="tmList"></ul><div class="wrap" style="margin-top:18px"><button class="main" id="tmGo">고른 생각 보기</button><button id="tmMore">5분 더 하기</button></div></dialog>
 <dialog id="dShow" aria-label="발표"><div id="sw"><div id="sl" aria-live="polite"></div><div id="sc"><button id="sP" aria-label="이전 장">이전</button><span id="sN"></span><button id="sX" aria-label="다음 장">다음</button><button id="sE">끝내기</button></div></div></dialog>
 <dialog id="dMood" aria-label="무드보드"><h2>무드보드 <button data-x>닫기</button></h2><p id="mbP"></p><div id="mb"></div></dialog>
 <dialog id="dOut" aria-label="내보내기"><h2>내보내기 <button data-x>닫기</button></h2>
-  <div class="wrap"><button class="main" id="oPng" hidden>PNG 저장</button><button id="oSvg" hidden>SVG 저장</button><button id="oCopy">SVG 복사</button><button id="tidy">자리 자동 정리</button></div>
+  <div class="wrap"><button class="main" id="oPng" hidden>PNG 저장</button><button id="oSvg" hidden>SVG 저장</button><button id="oCopy">SVG 복사</button></div>
   <p>복사한 SVG는 Figma나 Illustrator 화면에 바로 붙여넣을 수 있어요.</p>
+  <h3>글 뼈대로 바꾸기</h3><p>큰 가지는 소제목, 작은 가지는 그 아래 내용이 돼요. 기획서나 글의 초안으로 이어 써 보세요.</p><div class="wrap"><button class="main" id="oDf">글 뼈대 보기</button></div>
   <h3>텍스트로 주고받기</h3><textarea id="txt" aria-label="들여쓰기 텍스트" spellcheck="false"></textarea>
   <p>들여쓰기 한 칸이 가지 한 단계예요. &gt;로 시작하는 줄은 바로 위 가지의 메모가 돼요. 메모를 붙여넣어 새 맵으로 만들 수도 있어요.</p>
   <div class="wrap"><button id="tCopy">텍스트 복사</button><button id="tMake">이 텍스트로 새 맵</button></div></dialog>
+<dialog id="dDraft" aria-label="글 뼈대"><h2>글 뼈대 <button data-x>닫기</button></h2><div class="seg" id="dfK" role="group" aria-label="담을 생각"><button data-f="0" aria-pressed="true">모든 생각</button><button data-f="1" aria-pressed="false">고른 생각만</button></div><div id="df" tabindex="0"></div><div class="wrap"><button class="main" id="dfC">글 복사</button><button id="dfS" hidden>파일로 저장</button></div><p>문서에 붙여넣으면 제목과 목록 모양이 함께 옮겨져요.</p></dialog>
 <dialog id="dLook" aria-label="이미지 크게보기"><h2><span id="lkT"></span><button data-x>닫기</button></h2><img id="lkI" alt=""><div class="row" id="lkNav"><button id="lkP">이전</button><span id="lkN"></span><button id="lkX">다음</button></div></dialog>
-<dialog id="dHelp" aria-label="사용법"><h2>사용법 <button data-x>닫기</button></h2><dl>
-  <dt>Tab</dt><dd>아래 단계 가지 추가</dd><dt>Enter</dt><dd>옆 가지 추가, 입력 중에는 완료</dd><dt>Shift+Enter</dt><dd>입력 중 줄바꿈</dd><dt>두 번 클릭, F2</dt><dd>글 수정 (바로 타이핑하면 새로 쓰기)</dd><dt>방향키</dt><dd>가지 사이 이동</dd><dt>Alt+↑ ↓</dt><dd>순서 바꾸기</dd><dt>Space</dt><dd>접기, 펼치기</dd><dt>S</dt><dd>별표</dd><dt>Delete</dt><dd>가지 삭제</dd><dt>⌘/Ctrl+Z</dt><dd>실행 취소 (Shift와 함께 다시 실행)</dd><dt>가지 끌기</dt><dd>자유롭게 옮기기, 다른 가지 위에 놓으면 그 아래로 이동</dd><dt>빈 곳 끌기, 스크롤</dt><dd>화면 이동</dd><dt>⌘/Ctrl+스크롤</dt><dd>확대, 축소 (손가락 두 개로도 가능)</dd><dt>이미지</dt><dd>가지 위로 끌어다 놓거나 붙여넣기, 크게보기를 누르면 확대</dd><dt>⌘/Ctrl+F</dt><dd>맵 안에서 찾기</dd><dt>잇기</dt><dd>떨어진 두 가지를 점선으로 잇기, 같은 두 가지를 다시 이으면 지우기</dd><dt>메모</dt><dd>가지에 긴 설명이나 링크 달기, 맵에서 메모 표시를 누르면 열려요</dd><dt>무드보드</dt><dd>이미지와 색만 모아 보기, 색을 누르면 코드 복사</dd><dt>억지로 잇기</dt><dd>질문 카드에서 먼 생각 두 개를 뽑아 합쳐 보기</dd><dt>색 뽑기</dt><dd>이미지가 있는 가지에서 색 5개 뽑기</dd><dt>발표 중 ← →</dt><dd>장 넘기기, Esc로 끝내기</dd><dt>#8DE88D</dt><dd>색상 코드를 쓰면 색 견본이 붙어요</dd></dl></dialog>
+<dialog id="dHelp" aria-label="사용법"><h2>사용법 <button data-x>닫기</button></h2><div class="wrap" style="margin-bottom:20px"><button id="tipR">처음 안내 다시 보기</button></div><dl>
+  <dt>Tab</dt><dd>아래 단계 가지 추가</dd><dt>Enter</dt><dd>옆 가지 추가, 입력 중에는 완료</dd><dt>Shift+Enter</dt><dd>입력 중 줄바꿈</dd><dt>두 번 클릭, F2</dt><dd>글 수정 (바로 타이핑하면 새로 쓰기)</dd><dt>방향키</dt><dd>가지 사이 이동</dd><dt>Alt+↑ ↓</dt><dd>순서 바꾸기</dd><dt>Space</dt><dd>접기, 펼치기</dd><dt>S</dt><dd>별표</dd><dt>Delete</dt><dd>가지 삭제</dd><dt>⌘/Ctrl+Z</dt><dd>실행 취소 (Shift와 함께 다시 실행)</dd><dt>가지 끌기</dt><dd>자유롭게 옮기기, 다른 가지 위에 놓으면 그 아래로 이동</dd><dt>자리 정리</dt><dd>끌어서 옮긴 가지를 모두 제자리로 되돌리기</dd><dt>빈 곳 끌기, 스크롤</dt><dd>화면 이동</dd><dt>⌘/Ctrl+스크롤</dt><dd>확대, 축소 (손가락 두 개로도 가능)</dd><dt>이미지</dt><dd>가지 위로 끌어다 놓거나 붙여넣기, 크게보기를 누르면 확대</dd><dt>⌘/Ctrl+F</dt><dd>맵 안에서 찾기</dd><dt>잇기</dt><dd>떨어진 두 가지를 점선으로 잇기, 같은 두 가지를 다시 이으면 지우기</dd><dt>메모</dt><dd>가지에 긴 설명이나 링크 달기, 맵에서 메모 표시를 누르면 열려요</dd><dt>무드보드</dt><dd>이미지와 색만 모아 보기, 색을 누르면 코드 복사</dd><dt>억지로 잇기</dt><dd>질문 카드에서 먼 생각 두 개를 뽑아 합쳐 보기</dd><dt>색 뽑기</dt><dd>이미지가 있는 가지에서 색 5개 뽑기</dd><dt>발표 중 ← →</dt><dd>장 넘기기, Esc로 끝내기</dd><dt>#8DE88D</dt><dd>색상 코드를 쓰면 색 견본이 붙어요</dd></dl></dialog>
 
 <script>
 {
@@ -460,6 +500,7 @@ const mk=(root,title)=>({id:uid()+uid(),title:title||root.t.replace(/\n/g,' '),u
 
 /* ---- 저장 ---- */
 const KEY='gaji.maps',load=k=>{try{return JSON.parse(localStorage.getItem(k))}catch{return null}},put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch{return false}};
+const slim=matchMedia('(max-width:640px)');
 let maps=load(KEY);
 /* 내 틀도 맵과 같은 곳에 tmpl 표시를 달아 저장한다. 맵 목록에는 real()만 보인다 */
 const real=()=>maps.filter(m=>!m.tmpl);
@@ -467,9 +508,10 @@ if(!Array.isArray(maps))maps=[];
 if(!real().length){const R=parse(SAMPLE);R.ico='가게';const m=mk(R,'예시: 동네 빵집 리브랜딩');m.sample=1;m.updated=0;maps.push(m)}
 let map=real().find(m=>m.id===load('gaji.last'))||real()[0],sel=map.root.id,und=[],red=[],col=null,me=null,mode='wait';
 const okId=v=>/^[a-z0-9]{8,40}$/.test(v)?v:'';
-const dirty=new Set();let timer=0,busy=false;
-const stat=s=>$('stat').textContent=s;
+const dirty=new Set();let timer=0,busy=false,full=false;
+const stat=s=>$('stat').textContent=$('mrS').textContent=s;
 function touch(m=map){m.updated=Date.now();delete m.sample;const ok=put(KEY,maps);dirty.add(m.id);
+  if(!ok&&mode!=='db'&&!full){full=true;toast('저장할 자리가 부족해요. 내 맵에서 안 쓰는 맵을 지워 주세요.')}else if(ok)full=false;
   if(mode==='db'){stat('저장 중');clearTimeout(timer);timer=setTimeout(flush,1200)}else stat(ok?'이 브라우저에 저장됨':'저장할 수 없음')}
 async function flush(){
   if(busy||!col)return;busy=true;let bad=false;
@@ -491,7 +533,7 @@ async function connect(){
     for(const m of maps)if(!m.s&&!m.sample)dirty.add(m.id);
     if(real().some(m=>!m.sample)&&!editing)maps=maps.filter(m=>!m.sample);
     if(!real().length)maps.push(mk(node('새 주제'),'새 맵'));
-    col=c;mode='db';put(KEY,maps);
+    col=c;mode='db';put(KEY,maps);if(far.size)ts=-1;
     if(!maps.includes(map))open(real().sort((a,b)=>b.updated-a.updated)[0]);else render();
     stat('');if(dirty.size)flush();
   }catch{mode='local';stat('이 브라우저에 저장')}
@@ -612,18 +654,18 @@ function render(){
   if(document.activeElement!==$('name'))$('name').value=map.title;
   $('bUndo').disabled=!und.length;$('bRedo').disabled=!red.length;
   for(const i of['tSib','tDel','tCol'])$(i).disabled=!b.d;$('tFold').disabled=!b.d||!b.n.c.length;
-  $('tFold').textContent=b.n.fold?'펼치기':'접기';$('tStar').textContent=b.n.star?'별표 빼기':'별표';$('tMemo').textContent=b.n.memo?'메모 보기':'메모';paintMemo();$('dot').style.background=b.d?tone(b.c):'none';$('tMix').hidden=!!b.d||!isMix(b.n.t);$('tLook').hidden=$('tPick').hidden=!b.n.img;$('tLink').textContent=linking?'잇기 취소':'잇기';$('tImg').textContent=b.n.img?'이미지 빼기':'이미지';
+  $('tFold').textContent=b.n.fold?'펼치기':'접기';$('tStar').textContent=b.n.star&&!slim.matches?'별표 빼기':'별표';$('tStar').classList.toggle('on',!!b.n.star);$('bar').classList.toggle('ln',!!linking);tip();sprig();$('tMemo').textContent=b.n.memo?'메모 보기':'메모';paintMemo();$('dot').style.background=b.d?tone(b.c):'none';$('tMix').hidden=!!b.d||!isMix(b.n.t);$('tLook').hidden=$('tPick').hidden=!b.n.img;$('tLink').textContent=linking?'잇기 취소':'잇기';$('tImg').textContent=b.n.img?'이미지 빼기':'이미지';
   $('qOn').textContent=pair?'이 둘을 합치면?':'‘'+b.n.t.replace(/\n/g,' ').slice(0,40)+'’에 대해';
 }
 function view(){$('vp')?.setAttribute('transform',`translate(${V.x} ${V.y}) scale(${V.z})`);if(editing)placeEd()}
 function ext(p=0){let a=1e9,b=1e9,c=-1e9,d=-1e9;for(const q of boxes){a=Math.min(a,q.x-q.w/2-22);c=Math.max(c,q.x+q.w/2+22);b=Math.min(b,q.y-q.h/2-12);d=Math.max(d,q.y+q.h/2+12)}
   for(const l of map.root.links||[]){const p=idx[l[0]],q=idx[l[1]];if(!p||!q)continue;const x=(p.x+q.x)/2-(q.y-p.y)*.1,y=(p.y+q.y)/2+(q.x-p.x)*.1;a=Math.min(a,x-26);c=Math.max(c,x+26);b=Math.min(b,y-26);d=Math.max(d,y+26)}
   return{x:a-p,y:b-p,w:c-a+2*p,h:d-b+2*p}}
-function fit(){const W=cv.clientWidth,H=cv.clientHeight,e=ext(),t=70,h=H-t-86;let z=Math.min((W-32)/e.w,h/e.h,1.25);const small=z<.42;z=Math.max(z,.42);
+function fit(){const W=cv.clientWidth,H=cv.clientHeight,e=ext(),t=slim.matches?54:70,h=H-t-86;let z=Math.min((W-32)/e.w,h/e.h,1.25);const small=z<.42;z=Math.max(z,.42);
   V={z,x:W/2-(small&&(W-32)/e.w<.42?0:e.x+e.w/2)*z,y:t+h/2-(e.y+e.h/2)*z};view()}
 function zoom(k,x=cv.clientWidth/2,y=cv.clientHeight/2){const z=Math.min(3,Math.max(.15,V.z*k));V.x=x-(x-V.x)*z/V.z;V.y=y-(y-V.y)*z/V.z;V.z=z;view()}
 function reveal(id=sel){const b=idx[id];if(!b)return;const W=cv.clientWidth,H=cv.clientHeight,l=(b.x-b.w/2)*V.z+V.x,r=l+b.w*V.z,t=(b.y-b.h/2)*V.z+V.y,d=t+b.h*V.z;
-  if(l<30)V.x+=30-l;else if(r>W-50)V.x-=r-W+50;if(t<70)V.y+=70-t;else if(d>H-100)V.y-=d-H+100;view()}
+  const g=Math.max(50,(b.d?52:62)*V.z),L=b.d&&b.side<0?g:30,O=b.d&&b.side<0?30:g;/* + 단추까지 보이게 */if(l<L)V.x+=L-l;else if(r>W-O)V.x-=r-W+O;if(t<70)V.y+=70-t;else if(d>H-100)V.y-=d-H+100;view()}
 
 /* ---- 편집 ---- */
 function record(b){if(JSON.stringify(map.root)===b)return false;und.push(b);if(und.length>150)und.shift();red=[];touch();glide();return true}
@@ -671,7 +713,7 @@ const shut=()=>{saveMemo();memoId=null;$('memo').hidden=$('cols').hidden=$('icon
 const P=new Map();let last={},pinch=0;
 const at=e=>{const r=cv.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]};
 const inside=(n,id)=>n.id===id||n.c.some(c=>inside(c,id));
-cv.addEventListener('pointerdown',e=>{if(e.button)return;e.preventDefault();const id=e.target.closest('[data-id]')?.dataset.id,plus=e.target.closest('[data-plus]'),big=e.target.closest('[data-look]'),memo=e.target.closest('[data-memo]');commit();cv.focus({preventScroll:true});shut();
+cv.addEventListener('pointerdown',e=>{if(e.button)return;e.preventDefault();const id=e.target.closest('[data-id]')?.dataset.id,plus=e.target.closest('[data-plus]'),big=e.target.closest('[data-look]'),memo=e.target.closest('[data-memo]');commit();cv.focus({preventScroll:true});shut();wide(false);
   cv.setPointerCapture(e.pointerId);P.set(e.pointerId,at(e));if(P.size===2){if(drag?.live)map.root=JSON.parse(drag.before);drag=drop=null;const[a,b]=[...P.values()];pinch=Math.hypot(a[0]-b[0],a[1]-b[1]);render();return}
   const[x,y]=at(e);drag={id:id&&idx[id]?id:null,plus,big,memo,x,y,vx:V.x,vy:V.y};if(drag.id){sel=id;const n=idx[id].n;drag.dx=n.dx||0;drag.dy=n.dy||0;drag.before=JSON.stringify(map.root);render()}});
 cv.addEventListener('pointermove',e=>{if(!P.has(e.pointerId))return;const o=P.get(e.pointerId),q=at(e);P.set(e.pointerId,q);
@@ -693,12 +735,31 @@ function up(e){if(!P.delete(e.pointerId))return;cv.classList.remove('pan');const
 cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
 cv.addEventListener('wheel',e=>{e.preventDefault();const m=e.deltaMode?18:1;if(e.ctrlKey||e.metaKey)zoom(Math.exp(-Math.max(-60,Math.min(60,e.deltaY*m))*.008),...at(e));else{V.x-=(e.shiftKey&&!e.deltaX?e.deltaY:e.deltaX)*m;V.y-=(e.shiftKey?0:e.deltaY)*m;view()}},{passive:false});
 
+/* ---- 처음 안내: 한 줄씩 보여 주고, 따라 하면 다음 줄로 넘어간다 ---- */
+let ts=load('gaji.tip')||real().some(m=>!m.sample)?-1:0,tn=0,tq=0;
+const tipDone=()=>{ts=-1;put('gaji.tip',1);clearTimeout(tq);$('tip').hidden=true};
+function tip(){if($('app').hidden||ts<0||ts>3){if(ts!==4)$('tip').hidden=true;return}
+  const n=count(map.root),kid=editing&&editing.id!==map.root.id;
+  if(ts===0&&!editing)ts=1;if(ts===1&&editing&&!kid)ts=0;if(ts===1){if(kid){ts=2;tn=n-1}}else if(ts===2&&!editing)ts=n>tn?3:1;
+  if(ts===3&&!$('card').hidden){ts=4;clearTimeout(tq);tq=setTimeout(tipDone,3200)}
+  const p=matchMedia('(pointer:coarse)').matches||slim.matches,t=['가운데에 주제를 적고 '+(p?'빈 곳을 눌러 보세요':'<b>Enter</b>를 눌러 보세요'),p?'<b>+</b>를 눌러 가지를 뻗어 보세요':'<b>Tab</b>을 눌러 가지를 뻗어 보세요',p?'떠오른 생각을 적고 빈 곳을 눌러요':'떠오른 생각을 적고 <b>Enter</b>를 눌러요','생각이 막히면 <b>질문 카드</b>를 눌러 보세요','좋아요. 이제 마음껏 펼쳐 보세요'][ts];
+  if($('tipT').innerHTML!==t||$('tip').hidden){$('tipT').innerHTML=t;$('tip').classList.toggle('end',ts===4);$('tip').hidden=false}}
+
+/* ---- 자라는 새싹: 생각이 10, 25, 50개를 넘을 때 로고가 자란다 ---- */
+let gm=null,gs=0;
+function sprig(){if(editing?.fresh||drag)return;const n=count(map.root),g=n>=50?3:n>=25?2:n>=10?1:0,h=$('bHome');if(gm===map&&g>gs)toast(['','생각이 10개를 넘었어요. 새싹이 푸르러졌어요','생각이 25개를 넘었어요. 새잎이 돋았어요','생각이 50개를 넘었어요. 꽃이 피었어요'][g]);gm=map;gs=g;h.dataset.g=g;h.title='생각 '+n+'개'}
+
 /* ---- 버튼 ---- */
 const click=(i,f)=>$(i).addEventListener('click',f);
 let tt=0;const toast=s=>{$('toast').textContent=s;$('toast').hidden=false;clearTimeout(tt);tt=setTimeout(()=>$('toast').hidden=true,2600)};
 const copy=async(s,m)=>{const d=document.querySelector('dialog[open]');try{await navigator.clipboard.writeText(s);d?.close();toast(m)}catch{d?.close();toast('복사가 막혔어요. 텍스트 칸에서 직접 복사해 주세요.')}};
 const show=i=>{commit();$(i).showModal()};
 document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d||e.target.closest('[data-x]'))d.close()}));
+click('bMore',()=>{commit();for(const b of $('mr').children)b.disabled=$(b.dataset.go).disabled;show('dMore')});
+click('mr',e=>{const i=e.target.closest('[data-go]')?.dataset.go;if(i){$('dMore').close();$(i).click()}});
+/* 휴대폰의 편집 막대는 자주 쓰는 것만 보이고, 점 세 개를 누르면 모두 펼쳐진다 */
+const wide=v=>{$('bar').classList.toggle('all',v);$('tMore').setAttribute('aria-expanded',v)};
+$('bar').addEventListener('click',e=>{const b=e.target.closest('button');if(b)wide(b.id==='tMore'&&!$('bar').classList.contains('all'))});
 $('bar').addEventListener('pointerdown',e=>{if(editing)e.preventDefault()});
 click('tKid',()=>add());click('tSib',()=>add(true));click('tEdit',()=>{commit();begin(sel)});click('tStar',starIt);click('tFold',fold);click('tDel',del);
 click('bUndo',()=>step(und,red));click('bRedo',()=>step(red,und));click('zIn',()=>zoom(1.25));click('zOut',()=>zoom(.8));click('zFit',fit);click('bHelp',()=>show('dHelp'));
@@ -784,7 +845,8 @@ function fuse(){const[a,b]=pair,t=$('qI').value.trim();if(!t){$('qI').focus();to
   const f=id=>all().find(n=>n.id===id),p=f(a);if(!p||!f(b)){deal();return}
   $('card').hidden=true;pair=null;const n=node(t);change(()=>{delete p.fold;p.c.push(n);(map.root.links||=[]).push([a,b]);sel=n.id});cv.focus({preventScroll:true});toast('새 가지를 달고 두 생각을 이었어요')}
 $('qI').addEventListener('keydown',e=>{e.stopPropagation();if(e.isComposing||e.keyCode===229)return;if(e.key==='Enter'){e.preventDefault();fuse()}else if(e.key==='Escape'){$('card').hidden=true;cv.focus({preventScroll:true})}});
-click('ask',()=>{commit();shut();if($('card').hidden)deal();$('card').hidden=!$('card').hidden});
+click('ask',()=>{commit();shut();if($('card').hidden)deal();$('card').hidden=!$('card').hidden;tip()});
+click('tipX',tipDone);click('tipR',()=>{$('dHelp').close();clearTimeout(tq);$('card').hidden=true;ts=1;render();cv.focus({preventScroll:true})});
 click('qNext',deal);click('qX',()=>$('card').hidden=true);
 click('qAdd',()=>{if(pair){fuse();return}const t=$('q').textContent;$('card').hidden=true;add(false,t);add()});
 $('name').addEventListener('input',e=>{map.title=e.target.value;touch()});
@@ -792,7 +854,7 @@ $('name').addEventListener('change',e=>{if(!e.target.value.trim()){e.target.valu
 
 function open(m){commit();if(m!==map){gl=null;linking=null;if(pair){pair=null;$('card').hidden=true}stopTime();closeFind()}map=m;put('gaji.last',m.id);sel=m.root.id;und=[];red=[];render();fit()}
 function make(root,title){commit();const m=mk(root,title);maps.push(m);open(m);touch();cv.focus()}
-function list(){own();$('list').innerHTML=real().sort((a,b)=>b.updated-a.updated).map(m=>`<li aria-current="${m===map}"><button class="open" data-o="${esc(m.id)}"><span>${esc(m.title)}</span><small>생각 ${count(m.root)}개${m.updated?', '+new Date(m.updated).toLocaleDateString('ko-KR',{month:'long',day:'numeric'}):''}</small></button><button data-d="${esc(m.id)}">삭제</button></li>`).join('')}
+function list(){own();bkSay();$('list').innerHTML=real().sort((a,b)=>b.updated-a.updated).map(m=>`<li aria-current="${m===map}"><button class="open" data-o="${esc(m.id)}"><span>${esc(m.title)}</span><small>생각 ${count(m.root)}개${m.updated?', '+new Date(m.updated).toLocaleDateString('ko-KR',{month:'long',day:'numeric'}):''}</small></button><button data-d="${esc(m.id)}">삭제</button></li>`).join('')}
 click('bMaps',()=>{commit();list();show('dMaps')});
 $('tpl').innerHTML='<span id="myS" hidden>내 틀</span><div class="wrap" id="my" hidden></div>'+GRP.map(([g,l,f])=>`<span data-for="${f}">${g}</span><div class="wrap" data-for="${f}">${l.map(k=>`<button data-t="${k}">${icon(ICO[k])}${k}</button>`).join('')}</div>`).join('');
 /* 홈과 새 맵 창의 [디자인][기획][글쓰기]를 함께 바꾼다 */
@@ -834,10 +896,23 @@ click('bOut',()=>{commit();warm();$('txt').value=toText(map.root);show('dOut')})
 click('oPng',()=>save(file('.png'),pngOut()));click('oSvg',()=>save(file('.svg'),warm().then(()=>new Blob([svgOut()],{type:'image/svg+xml'}))));
 click('oCopy',()=>copy(svgOut(),'SVG를 복사했어요. 디자인 툴에 붙여넣으세요.'));click('tCopy',()=>copy($('txt').value,'텍스트를 복사했어요'));
 click('tMake',()=>{const r=parse($('txt').value);if(r){$('dOut').close();make(r)}});
-click('tidy',()=>{$('dOut').close();change(()=>{const w=n=>{delete n.dx;delete n.dy;n.c.forEach(w)};w(map.root)});fit()});
+/* 글 뼈대: 주제는 제목, 큰 가지는 소제목, 딸린 생각이 있는 가지는 작은 제목, 끝 가지는 목록 */
+let onlyStar=false;
+function draft(){const L=[],f=n=>n.t.replace(/\n/g,' ').trim(),r=map.root,memo=n=>n.memo?.split('\n').forEach(t=>t.trim()&&L.push(['p',t.trim()]));
+  const cut=n=>onlyStar&&!n.star?{...n,c:n.c.map(cut).filter(Boolean),gone:1}:n,live=n=>!n.gone||n.c.some(live),kids=n=>n.c.map(cut).filter(live);
+  const w=(n,d)=>{if(d<3&&(d===1||n.c.length)){L.push(['h'+(d+1),f(n)]);memo(n)}else L.push(['li',f(n),d-(d>2?2:1),n.memo?.replace(/\s*\n\s*/g,' ')||'']);const k=n.c.filter(live);/* 목록이 다음 작은 제목 밑으로 들어가 보이지 않게 끝 가지를 먼저 쓴다 */for(const c of d===1?[...k.filter(c=>!c.c.length),...k.filter(c=>c.c.length)]:k)w(c,d+1)};
+  L.push(['h1',f(r)]);memo(r);for(const s of[1,-1])for(const n of kids(r))if((n.side||1)===s)w(n,1);return L}
+const dfHtml=L=>{let h='',d=0;const to=n=>{for(;d<n;d++)h+='<ul>';for(;d>n;d--)h+='</ul>'};for(const[k,t,n,m]of L){if(k==='li'){to(n);h+='<li>'+esc(t)+(m?'<br><small>'+esc(m)+'</small>':'')+'</li>'}else{to(0);h+=`<${k}>${esc(t)}</${k}>`}}to(0);return h};
+const dfText=L=>L.map(([k,t,n,m],i)=>k==='li'?'  '.repeat(n-1)+'- '+t+(m?': '+m:''):(i&&k!=='p'?'\n':'')+({h1:'# ',h2:'## ',h3:'### '}[k]||'')+t).join('\n')+'\n';
+function dfPaint(){$('df').innerHTML=dfHtml(draft());$('df').scrollTop=0;for(const b of $('dfK').children)b.setAttribute('aria-pressed',+b.dataset.f===+onlyStar)}
+click('oDf',()=>{$('dOut').close();onlyStar=false;$('dfK').hidden=!picked().length;dfPaint();show('dDraft')});
+click('dfK',e=>{const b=e.target.closest('[data-f]');if(b){onlyStar=b.dataset.f==='1';dfPaint()}});
+click('dfC',async()=>{const L=draft(),t=dfText(L);try{await navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([dfHtml(L)],{type:'text/html'}),'text/plain':new Blob([t],{type:'text/plain'})})]);$('dDraft').close();toast('글 뼈대를 복사했어요. 문서에 붙여넣으세요.')}catch{copy(t,'글 뼈대를 복사했어요. 문서에 붙여넣으세요.')}});
+click('dfS',()=>{$('dDraft').close();save(file(' 글 뼈대.txt'),new Blob([dfText(draft())],{type:'text/plain'}))});
+click('tidy',()=>{commit();if(!all().some(n=>n.dx||n.dy)){fit();toast('이미 가지런해요');return}change(()=>{const w=n=>{delete n.dx;delete n.dy;n.c.forEach(w)};w(map.root)});fit()});
 
 /* ---- 공유 ---- */
-const SITE='https://claude.ai/artifact/XPp9PuzRBnVXi5ffa98q8G',DB=Promise.resolve(window.claude?.use?.('db')).catch(()=>null);
+const web=!window.claude?.use,SITE='https://claude.ai/artifact/XPp9PuzRBnVXi5ffa98q8G',DB=Promise.resolve(window.claude?.use?.('db')).catch(()=>null);
 /* ---- 집중 ---- */
 const press=(i,v)=>$(i).setAttribute('aria-pressed',v);
 click('uFocus',()=>{commit();focus=!focus;press('uFocus',focus);render();if(focus&&!idx[sel].d)toast('집중할 가지를 눌러 보세요')});
@@ -935,21 +1010,30 @@ async function recv(id){if(want===id)return;want=id;say('맵을 불러오는 중
     if(!d.exists){say('이 링크는 꺼졌거나 없는 링크예요. 보낸 사람에게 새 링크를 받아 주세요.');return}
     const v=d.data(),root=clean(JSON.parse(v.root));if(!root)throw 0;see({root,title:String(v.title||root.t).slice(0,80)})}
   catch{if(want===id)say('맵을 불러오지 못했어요. claude.ai에 로그인했는지 확인하고 다시 열거나, 보낸 사람에게 코드로 받아 주세요.')}}
-$('dSee').addEventListener('close',()=>{want='';seeing=null;if(location.hash.startsWith('#s-'))location.hash='#home'});
+$('dSee').addEventListener('close',()=>{want='';seeing=null;if(/^#[sm]-/.test(location.hash))location.hash='#home'});
 const seeBy=k=>{const v=$('seV'),a=(v.scrollLeft+v.clientWidth/2)/v.scrollWidth,b=(v.scrollTop+v.clientHeight/2)/v.scrollHeight;seeZ=Math.min(3,Math.max(.15,seeZ*k));sizeSee();v.scrollLeft=a*v.scrollWidth-v.clientWidth/2;v.scrollTop=b*v.scrollHeight-v.clientHeight/2};
 click('seI',()=>seeBy(1.25));click('seO',()=>seeBy(.8));
 click('seAdd',()=>{const o=seeing;if(!o)return;go();$('dSee').close();make(o.root,o.title);map.keep=1;touch();toast('내 맵에 담았어요. 이제 편집할 수 있어요.')});
 /* 받은 링크나 코드 */
 const inSay=t=>{$('inMsg').textContent=t;$('inMsg').hidden=!t};
 async function take(){const t=$('inCode').value.trim(),l=t.match(/#s-([a-z0-9]{8,40})/);inSay('');if(!t){inSay('링크나 코드를 먼저 붙여넣어 주세요.');return}
+  if(l&&web){inSay('claude.ai에서 만든 링크예요. 붙여넣지 말고 링크를 바로 눌러 열어 주세요.');return}
   if(l){$('dMaps').close();$('inCode').value='';recv(l[1]);return}
-  try{const o=await decode(t);$('dMaps').close();$('inCode').value='';see(o)}
+  try{const o=await decode(unlink(t)||t);$('dMaps').close();$('inCode').value='';see(o)}
   catch(e){inSay(e.message==='none'?'움틈 링크나 코드가 아니에요. GAJI로 시작하는 코드를 붙여넣어 주세요.':'코드가 중간에 잘렸어요. 처음부터 끝까지 다시 복사해 주세요.')}}
 click('inGo',take);$('inCode').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.isComposing){e.preventDefault();take()}});
 click('hIn',()=>{inSay('');list();show('dMaps');$('inCode').focus()});
 /* 보내기 */
 const link=()=>SITE+'#s-'+map.share;
-function shPaint(t){const on=!!map.share;$('shMake').hidden=on;for(const i of['shUrl','shCopy','shMore'])$(i).hidden=!on;if(on)$('shUrl').value=link();
+/* claude.ai 밖에서는 맵을 통째로 주소 뒤(#m-)에 담는다. # 뒤는 서버로 가지 않는다. 끝의 e는 중간에 잘렸는지 보는 표시 */
+const noPic=n=>{const{img,...o}=n;return{...o,c:n.c.map(noPic)}};
+async function webLink(m){const[,v,p]=(await encode({title:m.title,root:noPic(m.root)})).match(/^GAJI([01])\.([\w-]+)\.$/);return location.href.split('#')[0]+'#m-'+v+p+'e'}
+const unlink=t=>{const k=t.match(/#m-([01])([\w-]*)/);return k&&'GAJI'+k[1]+'.'+k[2].replace(/e$/,'')+(k[2].endsWith('e')?'.':'')};
+async function recvWeb(h){if(want===h)return;want=h;say('맵을 불러오는 중이에요');try{const o=await decode(unlink(h));if(want===h)see(o)}catch{if(want===h)say('링크가 중간에 잘렸어요. 보낸 사람에게 링크를 다시 받거나, 코드로 받아 주세요.')}}
+async function shWebPaint(){const m=map,b=$('shWeb'),pics=srcs(m.root).length;for(const i of['shMake','shCopy','shMore','shWho','shLong'])$(i).hidden=true;b.hidden=false;b.disabled=true;$('shUrl').hidden=false;$('shUrl').value='';
+  const l=await webLink(m);if(m!==map)return;$('shUrl').value=l;b.disabled=false;
+  $('shInfo').textContent='링크를 누르면 지금 모습 그대로의 맵이 바로 열려요. 맵을 고친 뒤에는 링크를 새로 복사해 보내 주세요.'+(pics?' 이미지는 링크에 담기지 않으니, 함께 보내려면 아래 코드를 써 주세요.':'')+(l.length>4000?' 맵이 커서 링크가 길어요. 메신저에서 잘리면 아래 코드로 보내 주세요.':'')}
+function shPaint(t){if(web){shWebPaint();return}const on=!!map.share;$('shMake').hidden=on;for(const i of['shUrl','shCopy','shMore'])$(i).hidden=!on;if(on)$('shUrl').value=link();
   $('shInfo').textContent=t||(on?'링크가 켜져 있어요. 맵을 고친 뒤에는 ‘지금 내용으로 바꾸기’를 눌러야 링크에도 보여요.':'지금 모습 그대로의 맵을 링크로 보여 줘요. 받은 사람이 고쳐도 내 맵은 바뀌지 않아요.')}
 const lock=v=>{for(const i of['shMake','shNew','shOff'])$(i).disabled=v};
 async function publish(){const m=map,id=m.share||[...crypto.getRandomValues(new Uint8Array(20))].map(v=>'abcdefghijklmnopqrstuvwxyz012345'[v&31]).join('');lock(true);shPaint('링크에 담는 중이에요');
@@ -958,13 +1042,31 @@ async function publish(){const m=map,id=m.share||[...crypto.getRandomValues(new 
   catch{if(m===map)shPaint('링크에 담지 못했어요. 로그인했는지, 이 사이트에 쓰기 권한이 있는지 확인해 주세요. 아래 코드는 바로 쓸 수 있어요.')}lock(false)}
 click('shMake',publish);click('shNew',publish);
 click('shOff',async()=>{const m=map;lock(true);try{const b=await soon(DB,20000);if(!b)throw 0;await soon(b.doc('shares/'+m.share).delete(),20000);m.share='';touch(m);shPaint('링크를 껐어요. 이제 이 링크로는 맵이 열리지 않아요.')}catch{shPaint('링크를 끄지 못했어요. 잠시 뒤 다시 해 주세요.')}lock(false)});
-click('shCopy',()=>copy(link(),'링크를 복사했어요'));
+click('shWeb',()=>copy($('shUrl').value,'링크를 복사했어요'));click('shCopy',()=>copy(link(),'링크를 복사했어요'));
 click('shCC',()=>{if(srcs(map.root).length&&!map.keep){map.keep=1;touch()}copy($('shCode').value,'코드를 복사했어요. 다른 기기에서 붙여넣으세요.')});
 click('bShare',async()=>{commit();shPaint();const m=map;$('shCode').value='';$('shCC').disabled=true;show('dShare');const c=await encode(m);if(m!==map)return;$('shCode').value=c;$('shCC').disabled=false});
 for(const i of['shUrl','shCode'])$(i).addEventListener('focus',e=>e.target.select());
 
+/* ---- 전체 백업: 맵과 내 틀을 파일 하나로 저장하고, 열 때는 지금 있는 맵에 더한다 ---- */
+const bkSay=t=>$('bkP').textContent=t||(web?'맵은 이 브라우저에만 저장돼요. 방문 기록을 지우면 함께 사라질 수 있으니 가끔 파일로 저장해 두세요.':'모든 맵과 내 틀을 파일 하나로 저장해 두고, 언제든 다시 불러올 수 있어요.');
+async function packPics(n){let img=n.img;if(img?.s&&!img.s.startsWith('data:')){const i=await grab(img.s);if(i){let s=shrink(i,900).toDataURL('image/webp',.8);if(!s.startsWith('data:image/webp'))s=shrink(i,900).toDataURL('image/jpeg',.8);img={...img,s}}}
+  const c=[];for(const k of n.c)c.push(await packPics(k));return{...n,...img&&{img},c}}
+click('bkS',async()=>{const l=maps.filter(m=>!m.sample);if(!l.length){bkSay('아직 저장할 맵이 없어요. 맵을 하나 만든 다음 저장해 주세요.');return}
+  const o=[];for(const m of l)o.push({title:m.title,updated:m.updated,tmpl:m.tmpl?1:0,root:await packPics(m.root)});
+  const d=new Date(),day=[d.getFullYear(),d.getMonth()+1,d.getDate()].map(v=>String(v).padStart(2,'0')).join('-');
+  try{await dl.save({filename:'움틈 백업 '+day+'.json',data:new Blob([JSON.stringify({umteum:1,maps:o})],{type:'application/json'})});bkSay('맵과 틀 '+o.length+'개를 파일에 담았어요.')}catch{bkSay('파일을 저장하지 않았어요.')}});
+click('bkO',()=>$('bkF').click());
+const sig=m=>JSON.stringify([m.title,m.tmpl?1:0,toText(m.root)]);
+$('bkF').addEventListener('change',async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;let v;
+  try{if(f.size>6e7)throw 0;v=JSON.parse(await f.text());if(!v.umteum||!Array.isArray(v.maps))throw 0}catch{bkSay('움틈 백업 파일이 아니에요. ‘움틈 백업’으로 시작하는 파일을 골라 주세요.');return}
+  const have=new Set(maps.filter(m=>!m.sample).map(sig)),add=[];let same=0;
+  for(const x of v.maps.slice(0,500)){const root=clean(x?.root);if(!root)continue;const m=mk(root,String(x.title||root.t).slice(0,80));m.updated=Math.min(Date.now(),+x.updated||0)||Date.now();if(x.tmpl)m.tmpl=1;if(have.has(sig(m))){same++;continue}have.add(sig(m));add.push(m)}
+  if(add.length){maps.push(...add);if(!put(KEY,maps)&&mode!=='db'){maps=maps.filter(m=>!add.includes(m));put(KEY,maps);bkSay('이 브라우저에 저장할 자리가 부족해요. 안 쓰는 맵을 지운 다음 다시 열어 주세요.');return}
+    for(const m of add)dirty.add(m.id);if(mode==='db')flush();list()}
+  bkSay(add.length?add.length+'개를 불러왔어요.'+(same?' 이미 있는 '+same+'개는 건너뛰었어요.':''):same?'파일에 있는 맵이 모두 이미 있어요.':'파일에 불러올 맵이 없어요.')});
+
 /* ---- 소개 홈 ---- */
-function route(){const m=location.hash==='#map',was=!$('app').hidden;if(!m)commit();$('app').hidden=!m;$('home').hidden=m;if(m&&!was){render();fit()}const s=location.hash.match(/^#s-([a-z0-9]{8,40})$/);if(s)recv(s[1])}
+function route(){const m=location.hash==='#map',was=!$('app').hidden;if(!m)commit();$('app').hidden=!m;$('home').hidden=m;if(m&&!was){render();fit()}const s=location.hash.match(/^#s-([a-z0-9]{8,40})$/);if(s)recv(s[1]);if(/^#m-[01]/.test(location.hash))recvWeb(location.hash)}
 function go(h='#map'){if(location.hash!==h)location.hash=h;route()}
 addEventListener('hashchange',route);
 const art=(bg,dim)=>scene('var(--ink)',bg,dim).map(s=>{const t=s.id?s.o.map(el).join('')+tapMemo(idx[s.id]):el(s),k=s.id?idx[s.id].k??1:1;return s.far?`<g class="far">${t}</g>`:k<1?`<g opacity="${k.toFixed(2)}">${t}</g>`:t}).join('');
@@ -984,7 +1086,7 @@ const SAY={'브랜드':'우리 브랜드가 사람이라면<br>어떤 모습일�
 '이야기 구조':'평범한 하루를<br>깨뜨린 사건은?','등장인물':'이 사람이 끝까지<br>숨기는 것은 무엇일까?','세계관':'지금과 딱 하나<br>다른 세계가 있다면?','에세이 글감':'요즘 자꾸<br>떠오르는 장면은?','콘텐츠 기획':'저장해 두고 싶은<br>이야기는 무엇일까?','사용자 인터뷰':'무엇을 물어야<br>속마음이 나올까?','시 쓰기':'이 순간은<br>무엇을 닮았을까?','그림책':'책장을 넘기면<br>무엇이 나타날까?','뜻밖의 주제':'엉뚱한 두 낱말이<br>만나면 어떤 이야기가 될까?'};
 const RAIL={d:['브랜드','제품 디자인','화면 UX','실내 디자인','건축 디자인','SCAMPER','육하원칙','빈 맵'],p:['서비스 기획','문제 정의','행사·캠페인','기획서 뼈대','콘텐츠 기획','사용자 인터뷰','페르소나','사용자 여정','육하원칙','빈 맵'],w:['이야기 구조','등장인물','세계관','에세이 글감','시 쓰기','그림책','뜻밖의 주제','육하원칙','빈 맵']};
 const grown={};
-const slim=matchMedia('(max-width:640px)');mid=matchMedia('(max-width:960px)');for(const m of[slim,mid])m.addEventListener('change',()=>pics());
+mid=matchMedia('(max-width:960px)');for(const m of[slim,mid])m.addEventListener('change',()=>pics());
 function pics(){
   /* 휴대폰에서는 PC 맵을 자르지 않고, 폭에 맞는 작은 맵을 따로 그린다 */
   const S=parse(slim.matches?'동네 빵집\n\t느낌\n\t\t빵 냄새\n\t\t햇살\n\t손님\n\t\t직장인\n\t\t할머니\n\t색\n\t\t버터\n\t\t불빛':mid.matches?'동네 빵집\n\t느낌\n\t\t빵 냄새\n\t\t아침 햇살\n\t손님\n\t\t직장인\n\t\t할머니\n\t색\n\t\t버터\n\t\t오븐 불빛\n\t로고\n\t\t식빵 모양\n\t\t손글씨\n\t공간\n\t\t열린 주방\n\t\t이름표\n\t포장\n\t\t창문 봉투\n\t\t날짜 도장':SAMPLE);S.ico='가게';S.c[0].c[1].star=1;if(slim.matches){S.t='동네\n빵집';S.c.forEach((n,i)=>{n.side=1;n.col=i})}else S.c[3].c[mid.matches?1:2].star=1;
@@ -999,7 +1101,6 @@ function pics(){
   /* 펼친 다음에 쓰는 기능 그림 */
   const put=(q,h)=>{const e=document.querySelector(q);e.querySelector(':scope>svg:not(.i)')?.remove();e.insertAdjacentHTML('beforeend',h)},M=(t,sd,f)=>{const r=parse(t);r.c.forEach((n,i)=>{n.side=sd[i];n.col=i});f?.(r);return r},P='var(--panel)';
   const E=M('서점\n\t독자\n\t\t혼자 온 사람\n\t\t아이와 부모\n\t조명\n\t\t낮은 스탠드\n\t소리\n\t\t종이 넘김',[1,1,1]),on=new Set([E.id,E.c[0].id,...E.c[0].c.map(n=>n.id)]);put('#mv1',pic(E,P,b=>!on.has(b.n.id)));
-  const H=M('카페\n\t아침\n\t\t창가 햇살\n\t\t첫 커피\n\t색\n\t\t햇살 노랑\n\t\t우유 흰색',[1,1]);put('#mv2',pic(H,P,b=>!b.n.t.includes('햇살')));
   const K=M('향수\n\t기억\n\t\t비 온 뒤 흙\n\t장면\n\t\t새벽 숲\n\t병 모양\n\t\t젖은 돌',[1,1,1],r=>{r.links=[[r.c[2].c[0].id,r.c[0].c[0].id]]});put('#mv3',pic(K,P));
   document.querySelector('#mv3 path[stroke-dasharray]').classList.add('dr');
   const W=M('무드\n\t아침 들판\n\t\t#FFFEC4\n\t\t#FFFFFF\n\t\t#9BFFB7\n\t\t#8DE88D\n\t\t#16211D',[1],r=>{r.c[0].img={s:c.toDataURL(),w:340,h:230}});put('#mv4',pic(W,P));{const v=document.querySelector('#mv4>svg'),b=v.viewBox.baseVal,x=+v.querySelector('image').getAttribute('x')-34-b.x;v.removeAttribute('width');v.removeAttribute('height');v.setAttribute('viewBox',`${b.x+x} ${b.y} ${b.width-x} ${b.height}`)}
@@ -1087,13 +1188,13 @@ rail();document.querySelectorAll('.rv').forEach(e=>io.observe(e));
 const replay=(e,th,go,back)=>new IntersectionObserver(l=>{const x=l.at(-1),c=e.classList;if(!x.isIntersecting){if(c.contains('ran')){c.remove('ran');back?.()}}else if(x.intersectionRatio>=th-.01&&!c.contains('ran')){c.add('ran');go?.()}},{root:$('home'),threshold:[0,th]}).observe(e);
 const q1=q=>document.querySelector(q),grow=(k,q)=>[()=>{plays[q]=performance.now();grown[k]()},()=>{delete plays[q];grown[k]()}];
 document.querySelectorAll('.sp').forEach(e=>replay(e,.6));
-replay(q1('.win'),.3,...grow('win','.win>svg'));replay(q1('#mv4'),.6,...grow('mv4','#mv4>svg'));replay(q1('#mv1'),.6);replay(q1('#mv3'),.6);replay(q1('#mv6'),.6);replay(q1('#mv7'),.6);
+replay(q1('.win'),.3,...grow('win','.win>svg'));replay(q1('#mv4'),.6,...grow('mv4','#mv4>svg'));replay(q1('#mv1'),.6);replay(q1('#mv2'),.6);replay(q1('#mv3'),.6);replay(q1('#mv6'),.6);replay(q1('#mv7'),.6);
 {const t=q1('.ring small'),say=n=>t.textContent=`생각 ${n}개`;let id;if(!calm.matches){say(0);
 replay(t.closest('.pv'),.6,()=>{const a=performance.now(),f=()=>{const u=Math.min(1,(performance.now()-a)/1500);say(Math.round(18*(1-(1-u)**2)));if(u<1)id=requestAnimationFrame(f)};f()},()=>{cancelAnimationFrame(id);say(0)})}else t.closest('.pv').classList.add('ran')}
 
 /* ---- 시작 ---- */
 pics();render();route();connect();
-(window.claude?.use?window.claude.use('downloads'):Promise.resolve(webDl)).then(d=>{dl=d;if(d)$('oPng').hidden=$('oSvg').hidden=false}).catch(()=>{});
+(window.claude?.use?window.claude.use('downloads'):Promise.resolve(webDl)).then(d=>{dl=d;if(d)$('bkS').hidden=$('dfS').hidden=$('oPng').hidden=$('oSvg').hidden=false}).catch(()=>{});
 let moved=false;for(const t of['pointerdown','wheel','keydown'])addEventListener(t,()=>moved=true,{once:true,capture:true});
 document.fonts?.addEventListener('loadingdone',()=>{pics();render();paintSee();if(!moved&&cv.clientWidth)fit()});
 const ro=new ResizeObserver(()=>{if(cv.clientWidth)moved?view():fit()});ro.observe(cv);
